@@ -23,7 +23,7 @@ permalink: /
         进入赛事控制台 <span aria-hidden="true">→</span>
       </a>
       <a class="button button-secondary"
-         href="{{ '/05-trial/' | relative_url }}">
+         href="{{ '/pricing/' | relative_url }}">
         了解三天试用
       </a>
     </div>
@@ -148,7 +148,7 @@ permalink: /
 
 你可以用这段时间完成注册、终端配对、赛事创建和实际计时测试，再决定是否继续使用。
 
-[查看试用规则 →](./05-trial)
+[查看试用与定价规则 →](./pricing)
 
 ## 四步开始一场赛事
 
@@ -201,6 +201,7 @@ permalink: /
 9. [多屏同步](./09-realtime) — 状态更新、网络恢复和设备协作
 10. [团队协作](./10-permissions) — 角色权限与俱乐部隔离
 11. [常见问题](./11-faq) — 配对、断网、授权和常见故障
+12. [定价与试用](./pricing) — 试用额度、价格方案和续期
 
 ## 产品动态
 

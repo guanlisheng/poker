@@ -74,4 +74,6 @@ permalink: /05-trial/
 
 [进入管理端](https://poker.nkucyd.cn/)
 
+[查看定价与试用说明](./pricing)
+
 [查看常见问题](./11-faq)

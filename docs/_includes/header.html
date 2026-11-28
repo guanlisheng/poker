@@ -31,6 +31,11 @@
         动态
       </a>
 
+      <a href="{{ '/pricing/' | relative_url }}"
+         {% if page.url contains 'pricing' %}aria-current="page"{% endif %}>
+        定价
+      </a>
+
       <a class="nav-cta"
          href="https://poker.nkucyd.cn/">
         开始使用

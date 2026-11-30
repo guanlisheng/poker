@@ -1,16 +1,26 @@
-{% assign ordered_pages = site.pages | sort: "name" %}
+{% assign lang = page.lang | default: 'zh-CN' %}
+{% assign prefix = '' %}
+{% if lang == 'en' %}
+  {% assign prefix = '/en' %}
+{% endif %}
+
 {% assign chapter_pages = "" | split: "" %}
 
-{% for p in ordered_pages %}
-  {% assign prefix = p.name | slice: 0, 2 %}
-  {% assign separator = p.name | slice: 2, 1 %}
+{% for p in site.pages %}
+  {% assign p_lang = p.lang | default: 'zh-CN' %}
+  {% if p_lang == lang %}
+    {% assign prefix_name = p.name | slice: 0, 2 %}
+    {% assign separator = p.name | slice: 2, 1 %}
 
-  {% if prefix contains "0" or prefix contains "1" or prefix contains "2" or prefix contains "3" or prefix contains "4" or prefix contains "5" or prefix contains "6" or prefix contains "7" or prefix contains "8" or prefix contains "9" %}
-    {% if separator == "-" %}
-      {% assign chapter_pages = chapter_pages | push: p %}
+    {% if prefix_name contains "0" or prefix_name contains "1" or prefix_name contains "2" or prefix_name contains "3" or prefix_name contains "4" or prefix_name contains "5" or prefix_name contains "6" or prefix_name contains "7" or prefix_name contains "8" or prefix_name contains "9" %}
+      {% if separator == "-" %}
+        {% assign chapter_pages = chapter_pages | push: p %}
+      {% endif %}
     {% endif %}
   {% endif %}
 {% endfor %}
+
+{% assign chapter_pages = chapter_pages | sort: "name" %}
 
 {% assign current_index = nil %}
 
@@ -26,7 +36,7 @@
   {% assign previous_page = chapter_pages[previous_index] %}
   {% assign next_page = chapter_pages[next_index] %}
 
-  <nav class="auto-nav" aria-label="篇幅导航">
+  <nav class="auto-nav" aria-label="{% if lang == 'en' %}Section navigation{% else %}篇幅导航{% endif %}">
     <div class="auto-nav-side">
       {% if previous_index >= 0 and previous_page %}
         <a href="{{ previous_page.url | relative_url }}">
@@ -35,8 +45,8 @@
       {% endif %}
     </div>
 
-    <a class="auto-nav-home" href="{{ '/' | relative_url }}">
-      返回目录
+    <a class="auto-nav-home" href="{{ prefix | append: '/' | relative_url }}">
+      {% if lang == 'en' %}Back to index{% else %}返回目录{% endif %}
     </a>
 
     <div class="auto-nav-side auto-nav-right">

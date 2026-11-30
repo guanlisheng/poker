@@ -95,7 +95,7 @@ Poker Terminal 专门适配西瓜大屏，可以配合西瓜大屏完成相应�
 
 对于支持现代浏览器的电视、电脑或其他设备，也可以直接访问西瓜大屏页面：
 
-[打开西瓜大屏](https://poker.guanlisheng.com/terminal)
+[打开西瓜大屏](https://poker.nkucyd.cn/terminal)
 
 浏览器方式适合希望快速接入显示设备的场景，不需要为每一台设备都安装相同类型的应用。
 
@@ -223,8 +223,8 @@ Poker Terminal 专门适配西瓜大屏，可以配合西瓜大屏完成相应�
 
 ### 开始体验
 
-- [打开西瓜大屏](https://poker.guanlisheng.com/terminal)
-- [查看西瓜大屏使用指南](https://poker.guanlisheng.com/12-user-guide/)
+- [打开西瓜大屏](https://poker.nkucyd.cn/terminal)
+- [查看西瓜大屏使用指南](https://poker.guanlisheng.com/user-guide/)
 - [了解盲注时钟](https://poker.guanlisheng.com/01-clock/)
 - [了解赛事管理](https://poker.guanlisheng.com/02-tournament/)
 - [了解电视终端](https://poker.guanlisheng.com/03-terminal/)

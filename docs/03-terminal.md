@@ -59,6 +59,6 @@ permalink: /03-terminal/
 - 语音音量符合现场环境。
 - 设备休眠和网络中断后能按预期恢复。
 
-[继续阅读：多屏同步](./09-realtime)
+[继续阅读：多屏同步]({{ '/09-realtime/' | relative_url }})
 
 [查看大屏方案文章]({{ '/blog/poker-tournament-big-screen/' | relative_url }})

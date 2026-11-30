@@ -140,7 +140,7 @@ excerpt: "从赛事创建、盲注计时到电视终端配对、多屏同步和�
 
 对于支持现代浏览器的电视、电脑或其他设备，也可以直接打开西瓜大屏页面：
 
-[打开西瓜大屏](https://poker.guanlisheng.com/terminal)
+[打开西瓜大屏](https://poker.nkucyd.cn/terminal)
 
 浏览器方案不需要额外安装电视端 APK，适合希望快速接入显示设备的场景。
 
@@ -156,7 +156,7 @@ excerpt: "从赛事创建、盲注计时到电视终端配对、多屏同步和�
 
 三种方式服务于不同的设备场景，俱乐部可以根据现有设备和现场布局选择使用。
 
-更多大屏接入方式，可以参考：[西瓜大屏使用指南](https://poker.guanlisheng.com/12-user-guide/)。
+更多大屏接入方式，可以参考：[西瓜大屏使用指南](https://poker.guanlisheng.com/user-guide/)。
 
 ## 八、3–5 张桌子的小型俱乐部，如何开始？
 
@@ -185,8 +185,8 @@ excerpt: "从赛事创建、盲注计时到电视终端配对、多屏同步和�
 
 ### 开始体验
 
-- [打开西瓜大屏](https://poker.guanlisheng.com/terminal)
-- [查看用户指南](https://poker.guanlisheng.com/12-user-guide/)
+- [打开西瓜大屏](https://poker.nkucyd.cn/terminal)
+- [查看用户指南](https://poker.guanlisheng.com/user-guide/)
 - [了解盲注时钟](https://poker.guanlisheng.com/01-clock/)
 - [了解赛事管理](https://poker.guanlisheng.com/02-tournament/)
 - [了解电视终端](https://poker.guanlisheng.com/03-terminal/)

@@ -1,10 +1,16 @@
-{% unless page.url == "/" %}
-<nav class="breadcrumbs" aria-label="面包屑导航">
-  <a href="{{ '/' | relative_url }}">首页</a>
+{% assign lang = page.lang | default: 'zh-CN' %}
+{% assign prefix = '' %}
+{% if lang == 'en' %}
+  {% assign prefix = '/en' %}
+{% endif %}
+
+{% unless page.url == '/' or page.url == '/en/' %}
+<nav class="breadcrumbs" aria-label="{% if lang == 'en' %}Breadcrumb{% else %}面包屑导航{% endif %}">
+  <a href="{{ prefix | append: '/' | relative_url }}">{% if lang == 'en' %}Home{% else %}首页{% endif %}</a>
   <span aria-hidden="true">/</span>
 
   {% if page.url contains "/blog/" %}
-    <a href="{{ '/blog/' | relative_url }}">动态</a>
+    <a href="{{ prefix | append: '/blog/' | relative_url }}">{% if lang == 'en' %}Blog{% else %}动态{% endif %}</a>
     {% if page.layout == "post" %}
       <span aria-hidden="true">/</span>
       <span aria-current="page">{{ page.title | escape }}</span>

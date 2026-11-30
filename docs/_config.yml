@@ -4,7 +4,21 @@ url: "https://poker.guanlisheng.com"
 baseurl: ""
 
 lang: zh-CN
+locale: zh_CN
 timezone: Asia/Shanghai
+
+# SEO 与应用信息
+logo: /media/poker-introduction-poster.jpg
+image: /media/poker-introduction-poster.jpg
+author: guanlisheng
+twitter:
+  card: summary_large_image
+social:
+  name: guanlisheng
+  links:
+    - https://github.com/guanlisheng
+    - https://poker.nkucyd.cn/
+    - https://poker.guanlisheng.com/
 
 theme: minima
 markdown: kramdown
@@ -12,7 +26,7 @@ permalink: /blog/:title/
 
 plugins:
   - jekyll-feed
-  - jekyll-seo-tag
+  - jekyll-sitemap
 
 show_excerpts: true
 excerpt_separator: "\n\n"
@@ -39,6 +53,13 @@ defaults:
       type: posts
     values:
       layout: post
+
+  # 英文页面统一标记语言，供导航、hreflang 与结构化数据使用
+  - scope:
+      path: "en"
+      type: pages
+    values:
+      lang: en
 
 exclude:
   - README.md

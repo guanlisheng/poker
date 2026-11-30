@@ -1,24 +1,36 @@
+{% assign lang = page.lang | default: 'zh-CN' %}
+{% assign prefix = '' %}
+{% if lang == 'en' %}
+  {% assign prefix = '/en' %}
+{% endif %}
+
 <footer class="site-footer">
   <div class="wrapper footer-inner">
     <div>
-      <strong>{{ site.title | escape }}</strong>
-      <p>让比赛计时更清晰，让现场管理更简单。</p>
+      <strong>{% if lang == 'en' %}Xigua Daping{% else %}{{ site.title | escape }}{% endif %}</strong>
+      <p>{% if lang == 'en' %}Clearer blind timing, calmer live events.{% else %}让比赛计时更清晰，让现场管理更简单。{% endif %}</p>
     </div>
 
-    <nav aria-label="页脚导航">
-      <a href="{{ '/' | relative_url }}">首页</a>
-      <a href="{{ '/user-guide/' | relative_url }}">快速入门</a>
-      <a href="{{ '/blog/' | relative_url }}">产品动态</a>
-      <a href="{{ '/pricing/' | relative_url }}">定价</a>
-      <a href="{{ '/11-faq/' | relative_url }}">常见问题</a>
-      <a href="{{ '/privacy/' | relative_url }}">隐私说明</a>
+    <nav aria-label="{% if lang == 'en' %}Footer navigation{% else %}页脚导航{% endif %}">
+      <a href="{{ prefix | append: '/' | relative_url }}">{% if lang == 'en' %}Home{% else %}首页{% endif %}</a>
+      <a href="{{ prefix | append: '/user-guide/' | relative_url }}">{% if lang == 'en' %}Quick start{% else %}快速入门{% endif %}</a>
+      <a href="{{ prefix | append: '/blog/' | relative_url }}">{% if lang == 'en' %}Blog{% else %}产品动态{% endif %}</a>
+      <a href="{{ prefix | append: '/pricing/' | relative_url }}">{% if lang == 'en' %}Pricing{% else %}定价{% endif %}</a>
+      <a href="{{ prefix | append: '/11-faq/' | relative_url }}">{% if lang == 'en' %}FAQ{% else %}常见问题{% endif %}</a>
+      <a href="{{ prefix | append: '/contact/' | relative_url }}">{% if lang == 'en' %}Contact{% else %}联系我们{% endif %}</a>
+      <a href="{{ prefix | append: '/privacy/' | relative_url }}">{% if lang == 'en' %}Privacy{% else %}隐私说明{% endif %}</a>
     </nav>
   </div>
 
   <div class="wrapper footer-legal">
     <p>
-      本产品用于线下赛事计时、信息展示及相关管理。
-      实际功能以当前发布版本为准。
+      {% if lang == 'en' %}
+        Xigua Daping is for live tournament timing, display and related management.
+        Actual features follow the current release.
+      {% else %}
+        本产品用于线下赛事计时、信息展示及相关管理。
+        实际功能以当前发布版本为准。
+      {% endif %}
     </p>
   </div>
 </footer>

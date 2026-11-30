@@ -57,6 +57,6 @@ permalink: /09-realtime/
 
 每台终端都应当明确对应哪场赛事。这样才能减少工作人员在多个赛事之间切换时的误操作。
 
-[继续阅读：终端配置](./03-terminal)
+[继续阅读：终端配置]({{ '/03-terminal/' | relative_url }})
 
-[继续阅读：团队协作](./10-permissions)
+[继续阅读：团队协作]({{ '/10-permissions/' | relative_url }})

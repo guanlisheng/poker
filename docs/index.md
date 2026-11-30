@@ -130,7 +130,7 @@ permalink: /
 
 具体可用的并行赛事数量、终端数量和功能范围，以当前俱乐部授权为准。
 
-[查看场地配置建议 →](./04-scale)
+[查看场地配置建议 →]({{ '/04-scale/' | relative_url }})
 
 ## 三种大屏接入方式
 
@@ -148,7 +148,7 @@ permalink: /
 
 你可以用这段时间完成注册、终端配对、赛事创建和实际计时测试，再决定是否继续使用。
 
-[查看试用与定价规则 →](./pricing)
+[查看试用与定价规则 →]({{ '/pricing/' | relative_url }})
 
 ## 四步开始一场赛事
 
@@ -157,14 +157,14 @@ permalink: /
 登录或注册赛事控制台，创建自己的俱乐部，
 或者使用所有者提供的加入邀请码。
 
-[了解俱乐部与成员权限 →](./10-permissions)
+[了解俱乐部与成员权限 →]({{ '/10-permissions/' | relative_url }})
 
 ### 2. 准备大屏终端
 
 在安卓电视或电视盒子上安装赛事终端 APK，
 打开应用并保持联网，等待屏幕显示配对二维码和六位配对码。
 
-[查看终端安装与配对指南 →](./03-terminal)
+[查看终端安装与配对指南 →]({{ '/03-terminal/' | relative_url }})
 
 ### 3. 添加设备
 
@@ -178,7 +178,7 @@ permalink: /
 创建赛事，选择盲注级别模板、显示主题和终端设备。
 检查赛事信息与大屏画面后，进入控制台开始比赛。
 
-[了解赛事创建与控制 →](./02-tournament)
+[了解赛事创建与控制 →]({{ '/02-tournament/' | relative_url }})
 
 ---
 
@@ -190,25 +190,26 @@ permalink: /
 
 ## 全部产品说明
 
-1. [盲注时钟](./01-clock) — 倒计时、暂停恢复和时间校准
-2. [赛事管理](./02-tournament) — 模板、赛事创建和现场操作
-3. [终端配置](./03-terminal) — 电视、投影与终端配对
-4. [俱乐部规模方案](./04-scale) — 家庭局、小型俱乐部和多屏场地
-5. [新用户试用](./05-trial) — 试用额度、到期和续期
-6. [主题与视觉](./06-themes) — 大屏布局和自定义主题
-7. [语音播报](./07-voice) — 升盲提醒、语音选项与静音
-8. [计分与图例](./08-chips) — 筹码颜色、面值和显示规则
-9. [多屏同步](./09-realtime) — 状态更新、网络恢复和设备协作
-10. [团队协作](./10-permissions) — 角色权限与俱乐部隔离
-11. [常见问题](./11-faq) — 配对、断网、授权和常见故障
-12. [定价与试用](./pricing) — 试用额度、价格方案和续期
+1. [盲注时钟]({{ '/01-clock/' | relative_url }}) — 倒计时、暂停恢复和时间校准
+2. [赛事管理]({{ '/02-tournament/' | relative_url }}) — 模板、赛事创建和现场操作
+3. [终端配置]({{ '/03-terminal/' | relative_url }}) — 电视、投影与终端配对
+4. [俱乐部规模方案]({{ '/04-scale/' | relative_url }}) — 家庭局、小型俱乐部和多屏场地
+5. [新用户试用]({{ '/05-trial/' | relative_url }}) — 试用额度、到期和续期
+6. [主题与视觉]({{ '/06-themes/' | relative_url }}) — 大屏布局和自定义主题
+7. [语音播报]({{ '/07-voice/' | relative_url }}) — 升盲提醒、语音选项与静音
+8. [计分与图例]({{ '/08-chips/' | relative_url }}) — 筹码颜色、面值和显示规则
+9. [多屏同步]({{ '/09-realtime/' | relative_url }}) — 状态更新、网络恢复和设备协作
+10. [团队协作]({{ '/10-permissions/' | relative_url }}) — 角色权限与俱乐部隔离
+11. [常见问题]({{ '/11-faq/' | relative_url }}) — 配对、断网、授权和常见故障
+12. [定价与试用]({{ '/pricing/' | relative_url }}) — 试用额度、价格方案和续期
 
 ## 产品动态
 
-{% for post in site.posts limit:3 %}
+{% assign zh_posts = site.posts | where_exp: "post", "post.lang != 'en'" | sort: "date" | reverse %}
+{% for post in zh_posts limit:3 %}
 - [{{ post.title | escape }}]({{ post.url | relative_url }}) — {{ post.date | date: "%Y-%m-%d" }}
 {% endfor %}
 
-[查看全部动态 →](./blog)
+[查看全部动态 →]({{ '/blog/' | relative_url }})
 
 {% include cta.html %}

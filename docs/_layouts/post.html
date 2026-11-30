@@ -2,9 +2,15 @@
 layout: default
 ---
 
+{% assign lang = page.lang | default: 'zh-CN' %}
+{% assign prefix = '' %}
+{% if lang == 'en' %}
+  {% assign prefix = '/en' %}
+{% endif %}
+
 <article class="post-article">
   <header class="post-header">
-    <p class="post-eyebrow">产品动态</p>
+    <p class="post-eyebrow">{% if lang == 'en' %}Product updates{% else %}产品动态{% endif %}</p>
     <h1>{{ page.title | escape }}</h1>
 
     <p class="post-meta">
@@ -34,6 +40,6 @@ layout: default
   <hr>
 
   <p>
-    <a href="{{ '/blog/' | relative_url }}">← 返回全部动态</a>
+    <a href="{{ prefix | append: '/blog/' | relative_url }}">← {% if lang == 'en' %}All posts{% else %}返回全部动态{% endif %}</a>
   </p>
 </article>

@@ -1,44 +1,57 @@
+{% assign lang = page.lang | default: 'zh-CN' %}
+{% assign prefix = '' %}
+{% if lang == 'en' %}
+  {% assign prefix = '/en' %}
+{% endif %}
+{% assign home_url = prefix | append: '/' %}
+
 <header class="site-header">
   <div class="wrapper header-inner">
-    <a class="site-brand" href="{{ '/' | relative_url }}">
-      <span class="brand-mark" aria-hidden="true">西</span>
-      <span>{{ site.title | escape }}</span>
+    <a class="site-brand" href="{{ home_url | relative_url }}">
+      <span class="brand-mark" aria-hidden="true">{% if lang == 'en' %}X{% else %}西{% endif %}</span>
+      <span>{% if lang == 'en' %}Xigua Daping{% else %}{{ site.title | escape }}{% endif %}</span>
     </a>
 
-    <nav class="site-nav" aria-label="主导航">
-      <a href="{{ '/' | relative_url }}"
-         {% if page.url == '/' %}aria-current="page"{% endif %}>
-        首页
+    <nav class="site-nav" aria-label="{% if lang == 'en' %}Main navigation{% else %}主导航{% endif %}">
+      <a href="{{ home_url | relative_url }}"
+         {% if page.url == home_url %}aria-current="page"{% endif %}>
+        {% if lang == 'en' %}Home{% else %}首页{% endif %}
       </a>
 
-      <a href="{{ '/user-guide/' | relative_url }}"
+      <a href="{{ prefix | append: '/user-guide/' | relative_url }}"
          {% if page.url contains 'user-guide' %}aria-current="page"{% endif %}>
-        快速入门
+        {% if lang == 'en' %}Quick start{% else %}快速入门{% endif %}
       </a>
 
-      <a href="{{ '/01-clock/' | relative_url }}"
+      <a href="{{ prefix | append: '/01-clock/' | relative_url }}"
          {% if page.url contains '01-clock' %}aria-current="page"{% endif %}>
-        产品功能
+        {% if lang == 'en' %}Features{% else %}产品功能{% endif %}
       </a>
 
-      <a href="{{ '/03-terminal/' | relative_url }}"
+      <a href="{{ prefix | append: '/03-terminal/' | relative_url }}"
          {% if page.url contains '03-terminal' %}aria-current="page"{% endif %}>
-        大屏方案
+        {% if lang == 'en' %}Big screen{% else %}大屏方案{% endif %}
       </a>
 
-      <a href="{{ '/blog/' | relative_url }}"
+      <a href="{{ prefix | append: '/blog/' | relative_url }}"
          {% if page.url contains '/blog/' %}aria-current="page"{% endif %}>
-        动态
+        {% if lang == 'en' %}Blog{% else %}动态{% endif %}
       </a>
 
-      <a href="{{ '/pricing/' | relative_url }}"
+      <a href="{{ prefix | append: '/pricing/' | relative_url }}"
          {% if page.url contains 'pricing' %}aria-current="page"{% endif %}>
-        定价
+        {% if lang == 'en' %}Pricing{% else %}定价{% endif %}
       </a>
+
+      {% if lang == 'en' %}
+        <a class="lang-switch" href="{{ page.url | remove_first: '/en' | relative_url }}" hreflang="zh-CN" lang="zh-CN">中文</a>
+      {% else %}
+        <a class="lang-switch" href="{{ page.url | prepend: '/en' | relative_url }}" hreflang="en" lang="en">EN</a>
+      {% endif %}
 
       <a class="nav-cta"
          href="https://poker.nkucyd.cn/">
-        开始使用
+        {% if lang == 'en' %}Get started{% else %}开始使用{% endif %}
       </a>
     </nav>
   </div>

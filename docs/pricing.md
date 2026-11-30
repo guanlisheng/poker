@@ -80,7 +80,9 @@ permalink: /pricing/
 
 **第一步：联系获取授权码**
 
-通过微信联系 `nkucyd`，注明俱乐部名称和需要的授权时长。
+通过微信联系 `nkucyd` 或 `guanlisheng`，注明俱乐部名称和需要的授权时长。
+
+更多联系方式见[联系我们]({{ '/contact/' | relative_url }})。
 
 **第二步：确认价格与额度**
 

@@ -1,0 +1,25 @@
+# 同时存在中英文版本的页面路径（中文路径）。
+# alternates 使用该列表生成 hreflang，避免指向不存在的翻译页面。
+- /
+- /user-guide/
+- /contact/
+- /pricing/
+- /privacy/
+- /01-clock/
+- /02-tournament/
+- /03-terminal/
+- /04-scale/
+- /05-trial/
+- /06-themes/
+- /07-voice/
+- /08-chips/
+- /09-realtime/
+- /10-permissions/
+- /11-faq/
+- /old-android-tv/
+- /blog/
+- /blog/three-days-trial/
+- /blog/poker-tournament-big-screen/
+- /blog/poker-tournament-multi-screen-sync/
+- /blog/run-a-poker-tournament/
+- /blog/xigua-daping-pricing/

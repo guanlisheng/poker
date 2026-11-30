@@ -1,0 +1,57 @@
+{% assign home_url = '/' | absolute_url %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "{{ home_url }}#organization",
+      "name": "西瓜大屏",
+      "alternateName": ["Xigua Daping", "guanlisheng", "nkucyd"],
+      "url": "{{ home_url }}",
+      "logo": "{{ site.logo | absolute_url }}",
+      "sameAs": [
+        "https://poker.nkucyd.cn/",
+        "https://poker.guanlisheng.com/",
+        "https://github.com/guanlisheng"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "url": "{{ '/contact/' | absolute_url }}",
+          "availableLanguage": ["zh-CN", "en"]
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{{ home_url }}#website",
+      "url": "{{ home_url }}",
+      "name": "西瓜大屏",
+      "alternateName": "Xigua Daping",
+      "inLanguage": ["zh-CN", "en"],
+      "publisher": {
+        "@id": "{{ home_url }}#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "西瓜大屏",
+      "alternateName": "Xigua Daping",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Android, iOS",
+      "description": "Blind clock, tournament management and multi-screen display for live poker events.",
+      "url": "{{ home_url }}",
+      "inLanguage": ["zh-CN", "en"],
+      "offers": {
+        "@type": "Offer",
+        "price": "58",
+        "priceCurrency": "CNY",
+        "url": "{{ '/pricing/' | absolute_url }}",
+        "description": "3-day free trial; weekly, monthly and yearly licences."
+      }
+    }
+  ]
+}
+</script>

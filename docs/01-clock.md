@@ -37,6 +37,6 @@ permalink: /01-clock/
 5. 刷新终端，检查是否恢复到正确的比赛状态。
 6. 在实际网络条件下测试重连。
 
-[继续阅读：赛事管理](./02-tournament)
+[继续阅读：赛事管理]({{ '/02-tournament/' | relative_url }})
 
-[继续阅读：多屏同步](./09-realtime)
+[继续阅读：多屏同步]({{ '/09-realtime/' | relative_url }})

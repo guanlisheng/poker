@@ -1,21 +1,32 @@
+{% assign lang = page.lang | default: 'zh-CN' %}
+{% assign prefix = '' %}
+{% if lang == 'en' %}
+  {% assign prefix = '/en' %}
+{% endif %}
+
 <section class="cta-panel">
   <div>
-    <h2>先用一块屏幕，跑通一场比赛</h2>
+    <h2>{% if lang == 'en' %}Start with one screen and run a tournament{% else %}先用一块屏幕，跑通一场比赛{% endif %}</h2>
     <p>
-      从浏览器终端开始，完成设备配对、赛事分配和倒计时测试。
-      是否升级使用，取决于实际需求。
+      {% if lang == 'en' %}
+        Start with the browser terminal, then pair devices, assign a tournament and test the countdown.
+        Whether to upgrade depends on your actual needs.
+      {% else %}
+        从浏览器终端开始，完成设备配对、赛事分配和倒计时测试。
+        是否升级使用，取决于实际需求。
+      {% endif %}
     </p>
   </div>
 
   <div class="cta-actions">
     <a class="button button-primary"
        href="https://poker.nkucyd.cn/">
-      进入管理端
+      {% if lang == 'en' %}Open console{% else %}进入管理端{% endif %}
     </a>
 
     <a class="button button-secondary"
-       href="{{ '/pricing/' | relative_url }}">
-      了解三天试用
+       href="{{ prefix | append: '/pricing/' | relative_url }}">
+      {% if lang == 'en' %}See the 3-day trial{% else %}了解三天试用{% endif %}
     </a>
   </div>
 </section>

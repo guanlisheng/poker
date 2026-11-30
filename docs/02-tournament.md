@@ -48,6 +48,6 @@ permalink: /02-tournament/
 - 日常操作人员负责创建赛事、现场控制和终端分配。
 - 只读成员负责查看赛事信息。
 
-[继续阅读：团队协作](./10-permissions)
+[继续阅读：团队协作]({{ '/10-permissions/' | relative_url }})
 
-[继续阅读：终端配置](./03-terminal)
+[继续阅读：终端配置]({{ '/03-terminal/' | relative_url }})

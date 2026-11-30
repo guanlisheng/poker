@@ -43,6 +43,11 @@
         {% if lang == 'en' %}Pricing{% else %}定价{% endif %}
       </a>
 
+      <a href="{{ prefix | append: '/contact/' | relative_url }}"
+         {% if page.url contains 'contact' %}aria-current="page"{% endif %}>
+        {% if lang == 'en' %}Contact{% else %}联系{% endif %}
+      </a>
+
       {% if lang == 'en' %}
         <a class="lang-switch" href="{{ page.url | remove_first: '/en' | relative_url }}" hreflang="zh-CN" lang="zh-CN">中文</a>
       {% else %}

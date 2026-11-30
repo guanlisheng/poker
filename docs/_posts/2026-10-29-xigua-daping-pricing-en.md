@@ -2,7 +2,7 @@
 layout: post
 lang: en
 title: "Xigua Daping pricing: 3-day free trial, weekly licence from CNY 58"
-description: "Free trial rules, weekly, monthly and yearly licence prices, renewal steps and what happens to your data after expiry. Create your first club and try it free for 3 days."
+description: "Free trial rules, weekly, monthly and two-year licence prices, renewal steps and what happens to your data after expiry. Create your first club and try it free for 3 days."
 date: 2026-10-29 16:10:00 +0800
 permalink: /en/blog/xigua-daping-pricing/
 tags:
@@ -11,7 +11,7 @@ tags:
   - Licence
   - Free trial
   - Blind clock
-excerpt: "Xigua Daping offers a 3-day free trial plus weekly (CNY 58), monthly (CNY 198) and yearly (CNY 1,888) licences. Here is when each fits, how to buy and the common questions."
+excerpt: "Xigua Daping offers a 3-day free trial plus weekly (CNY 58), monthly (CNY 198) and two-year (CNY 1,888) licences. Here is when each fits, how to buy and the common questions."
 ---
 
 # Xigua Daping pricing: 3-day free trial, weekly licence from CNY 58
@@ -20,7 +20,7 @@ When you plan to use a blind clock and tournament screen in a poker club, the fi
 
 Xigua Daping is built for live poker events and provides tournament management, a blind clock, TV terminal pairing, multi-screen display and voice announcements.
 
-We offer a 3-day free trial plus weekly, monthly and yearly licences. Try a real tournament on your own hardware before committing.
+We offer a 3-day free trial plus weekly, monthly and two-year licences. Try a real tournament on your own hardware before committing.
 
 > The full trial allowance, price list and renewal flow are also on the [Pricing and trial](/en/pricing/) page.
 
@@ -57,7 +57,7 @@ Three licence lengths are available.
 | --- | ---: | --- |
 | Weekly | CNY 58 / week | Short events and one-off occasions |
 | Monthly | CNY 198 / month | Regular games, billed monthly |
-| Yearly | CNY 1,888 / year | Clubs operating all year |
+| Two-year | CNY 1,888 / 2 years | Clubs operating long term |
 
 Prices are club licence prices. The exact tournament and device allowances must be confirmed before activation.
 
@@ -71,11 +71,11 @@ It suits short-term needs without committing to a full year.
 
 If your club organises games every month and wants continuous tournament management and big-screen timing, choose the monthly licence.
 
-### Yearly: for long-term use
+### Two-year: for long-term use
 
-If Xigua Daping is already part of the club's routine and you expect to use it all year, choose the yearly licence.
+If Xigua Daping is already part of the club's routine and you expect to use it for two years, choose the two-year licence.
 
-Before choosing yearly, use the trial to validate device compatibility, the workflow and your real requirements.
+Before choosing the two-year licence, use the trial to validate device compatibility, the workflow and your real requirements.
 
 ## 3. Does my data disappear after the trial?
 
@@ -99,7 +99,7 @@ Contact us on WeChat at `nkucyd` or `guanlisheng`, with your club name and the l
 
 **Step 2: Confirm price and allowance**
 
-Choose weekly, monthly or yearly, and confirm the tournament and device allowance of the production licence.
+Choose weekly, monthly or two-year, and confirm the tournament and device allowance of the production licence.
 
 **Step 3: Redeem the licence code**
 
@@ -145,7 +145,7 @@ If you are unsure, match the plan to how you actually use the product:
 - **Just trying it out:** start with the 3-day free trial.
 - **Only short events:** look at the weekly licence.
 - **Games every month:** consider the monthly licence.
-- **Long-term operations:** consider the yearly licence after validating the trial.
+- **Long-term operations:** consider the two-year licence after validating the trial.
 - **Several terminals or parallel tournaments:** confirm the production allowance before buying.
 
 Do not choose on price alone. Confirming that the product fits your venue and workflow usually matters more than the licence length.

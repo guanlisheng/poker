@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Pricing and trial
-description: Free trial allowance, weekly, monthly and yearly licence prices, renewal steps and expiry rules for Xigua Daping.
+description: Free trial allowance, weekly, monthly and two-year licence prices, renewal steps and expiry rules for Xigua Daping.
 permalink: /en/pricing/
 ---
 
@@ -9,7 +9,7 @@ permalink: /en/pricing/
 
 Xigua Daping is built for live poker events and provides tournament management, a blind clock, TV terminal pairing, multi-screen display and voice announcements.
 
-We offer a 3-day free trial plus weekly, monthly and yearly licences. Try a real tournament on your own hardware before committing.
+We offer a 3-day free trial plus weekly, monthly and two-year licences. Try a real tournament on your own hardware before committing.
 
 ## Free trial
 
@@ -42,7 +42,7 @@ Three licence lengths are available.
 | --- | ---: | --- |
 | Weekly | CNY 58 / week | Short events and one-off occasions |
 | Monthly | CNY 198 / month | Regular games, billed monthly |
-| Yearly | CNY 1,888 / year | Clubs operating all year |
+| Two-year | CNY 1,888 / 2 years | Clubs operating long term |
 
 Prices are club licence prices. The exact tournament and device allowances must be confirmed before activation.
 
@@ -56,11 +56,11 @@ It suits short-term needs without committing to a full year.
 
 If your club organises games every month and wants continuous tournament management and big-screen timing, choose the monthly licence.
 
-### Yearly: for long-term use
+### Two-year: for long-term use
 
-If Xigua Daping is already part of your club's routine and you expect to use it all year, choose the yearly licence.
+If Xigua Daping is already part of your club's routine and you expect to use it for two years, choose the two-year licence.
 
-Before choosing yearly, use the trial to validate device compatibility, the workflow and your real requirements.
+Before choosing the two-year licence, use the trial to validate device compatibility, the workflow and your real requirements.
 
 ## What happens when the trial expires?
 
@@ -84,7 +84,7 @@ Contact us on WeChat at `nkucyd` or `guanlisheng`, with your club name and the l
 
 **Step 2: Confirm price and allowance**
 
-Choose weekly, monthly or yearly, and confirm the tournament and device allowance of the production licence.
+Choose weekly, monthly or two-year, and confirm the tournament and device allowance of the production licence.
 
 **Step 3: Redeem the licence code**
 
@@ -126,7 +126,7 @@ If you are unsure, match the plan to how you actually use the product:
 - **Just trying it out:** start with the 3-day free trial.
 - **Only short events:** look at the weekly licence.
 - **Games every month:** consider the monthly licence.
-- **Long-term operations:** consider the yearly licence after validating the trial.
+- **Long-term operations:** consider the two-year licence after validating the trial.
 - **Several terminals or parallel tournaments:** confirm the production allowance before buying.
 
 Do not choose on price alone. Confirming that the product fits your venue and workflow usually matters more than the licence length.

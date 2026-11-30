@@ -37,7 +37,7 @@ excerpt: "从一块赛事大屏，到 5 台电视、5 场赛事同时运行，Fa
 
 先来看一下 Fat Fish Club 的实际比赛现场。
 
-![Fat Fish Club 扑克赛事现场](assets/images/fat-fish-club-03.jpg)
+![Fat Fish Club 扑克赛事现场](/assets/images/fat-fish-club-03.jpg)
 
 *Fat Fish Club 真实赛事现场：多张牌桌同时进行比赛，现场电视显示赛事计时信息。*
 
@@ -94,7 +94,7 @@ Fat Fish Club 目前已经支持：
 
 ## 三、赛事进行到哪里，抬头就能看到
 
-![Fat Fish Club 赛事大屏](assets/images/fat-fish-club-02.jpg)
+![Fat Fish Club 赛事大屏](/assets/images/fat-fish-club-02.jpg)
 
 *Fat Fish Club 现场赛事大屏，实时显示当前比赛状态。*
 
@@ -186,7 +186,7 @@ Fat Fish Club 目前已经支持：
 
 ## 六、现场的“冠军时刻”
 
-![Fat Fish Club 赛事现场](assets/images/fat-fish-club-01.jpg)
+![Fat Fish Club 赛事现场](/assets/images/fat-fish-club-01.jpg)
 
 *Fat Fish Club 赛事现场：选手与冠军奖杯，以及现场赛事大屏。*
 

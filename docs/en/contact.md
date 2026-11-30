@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Contact
-description: Reach the Xigua Daping team on WeChat (nkucyd or guanlisheng), GitHub, or the tournament console for licensing, trials and technical support.
+description: Reach the Xigua Daping team on WeChat (nkucyd or guanlisheng) or through the tournament console for licensing, trials and technical support.
 permalink: /en/contact/
 ---
 
@@ -16,14 +16,10 @@ Whether you need a licence, help after a trial expires, terminal pairing support
 
 Please mention your club name and what you need, for example "licence enquiry", "trial renewal" or "terminal pairing issue", so we can respond faster.
 
-## GitHub
-
-Bug reports and feature requests are welcome in the product repository:
-
-[https://github.com/guanlisheng/poker/issues](https://github.com/guanlisheng/poker/issues)
+## Reporting a problem
 
 When reporting an issue, include the device model, browser version, the time it happened and the steps that reproduce it.
-Please never post passwords, licence codes or other credentials publicly.
+Please never send passwords, licence codes or other credentials.
 
 ## Online services
 
@@ -39,6 +35,6 @@ Please never post passwords, licence codes or other credentials publicly.
 | Buy or renew a licence | WeChat: `nkucyd` or `guanlisheng` |
 | Restore access after a trial ends | Contact us on WeChat for a licence code, then redeem it as the club owner |
 | Terminal pairing or display problems | Check the [FAQ]({{ '/en/11-faq/' | relative_url }}) first, then contact us on WeChat |
-| Feature requests and bug reports | [GitHub Issues](https://github.com/guanlisheng/poker/issues) |
+| Feature requests and bug reports | WeChat: `nkucyd` or `guanlisheng` |
 
 See also [Pricing and trials]({{ '/en/pricing/' | relative_url }}) and [Quick start]({{ '/en/user-guide/' | relative_url }}).

@@ -78,6 +78,6 @@ Open the console and check the current version, licence status, terminal pairing
 
 When reporting a problem, include the device model, browser version, time, error message and repeatable steps. Never post passwords, licence codes or other credentials publicly.
 
-For human assistance, use the WeChat or GitHub channels on the [Contact page]({{ '/en/contact/' | relative_url }}).
+For human assistance, use the WeChat channels on the [Contact page]({{ '/en/contact/' | relative_url }}).
 
 {% include cta.html %}

@@ -82,7 +82,7 @@
   "author": {
     "@type": "Person",
     "name": "guanlisheng",
-    "url": "https://github.com/guanlisheng"
+    "url": {{ '/' | absolute_url | jsonify }}
   },
   "publisher": {
     "@id": {{ '/' | absolute_url | append: '#organization' | jsonify }}

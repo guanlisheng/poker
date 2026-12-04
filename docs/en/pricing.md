@@ -64,15 +64,12 @@ Before choosing the two-year licence, use the trial to validate device compatibi
 
 ## What happens when the trial expires?
 
-Under the current rules you need to redeem a licence code to keep using the product.
+After expiry, the club enters **read-only mode**:
 
-After expiry:
-
-- Existing data remains viewable.
-- The club becomes read-only.
-- Redeeming a licence code restores operations.
-
-So an expired trial does not mean your data is deleted immediately. If you plan to continue, arrange the renewal early so tournament management is not interrupted.
+- ✅ Existing data remains viewable
+- ❌ Cannot create or edit tournaments
+- ❌ Cannot add or remove devices
+- ✅ Redeeming a licence code restores all operations
 
 ## How do I buy or renew?
 
@@ -98,12 +95,12 @@ After redeeming, confirm that the new licence expiry is correct.
 
 No.
 
-Under the current rules:
+| When | Result |
+|---|---|
+| Renewing before expiry | New period added after the current expiry date |
+| Renewing after expiry | New period starts from redemption date |
 
-- **Renewing before expiry:** the new period is added after the current expiry date.
-- **Renewing after expiry:** the new period starts when the code is redeemed.
-
-If you know you will continue, renew early rather than waiting until the last day.
+Renew anytime; you don't need to wait until the last day.
 
 ## How is licensing counted across several clubs?
 

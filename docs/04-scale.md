@@ -24,20 +24,56 @@ permalink: /04-scale/
 
 **优先统一常用配置。**
 
-- 将常用盲注结构保存为模板。
-- 统一筹码图例和默认主题。
-- 为主屏、吧台屏等设备使用清晰的名称。
-- 明确谁可以修改赛事、谁只负责查看。
+```mermaid
+graph LR
+    subgraph _small[小型俱乐部]
+        direction TB
+        T1[主屏<br/>赛事A]
+        T2[吧台屏<br/>赛事A]
+    end
+    style _small fill:none,stroke:none
+    style T1 fill:#f1f8e9,stroke:#1769aa,color:#101828
+    style T2 fill:#f1f8e9,stroke:#1769aa,color:#101828
+```
 
-如果需要同时运行多场赛事，应先确认当前授权是否支持对应的并行数量。
+1~2 台终端 · 1~3 场并行
+
+- 将常用盲注结构保存为模板
+- 统一筹码图例和默认主题
+- 为主屏、吧台屏等设备命名清晰
+- 明确谁可以修改赛事、谁只负责查看
+
+> 如果需要同时运行多场赛事，先确认授权是否支持对应的并行数量。
 
 ## 多屏场地
 
 **先规划赛事与终端的对应关系。**
 
-例如，主区域显示赛事 A，另一区域显示赛事 B。每台终端都应在管理端明确绑定目标赛事，避免工作人员临时操作时选错对象。
+```mermaid
+graph TB
+    subgraph _venue[多屏场地]
+        direction LR
+        T1[主屏<br/>赛事A]
+        T2[区域B<br/>赛事B]
+    end
+    C[管理端<br/>控制台]
+    style _venue fill:none,stroke:none
+    style T1 fill:#f1f8e9,stroke:#1769aa,color:#101828
+    style T2 fill:#f1f8e9,stroke:#1769aa,color:#101828
+    style C fill:#e8f5e9,stroke:#42652e,color:#101828
 
-建议把设备命名、网络检查、语音音量和赛事模板纳入开赛前检查清单。
+    C --> T1
+    C --> T2
+```
+
+每台终端应在管理端明确绑定目标赛事，避免工作人员操作时选错对象。
+
+**建议将以下内容纳入开赛前检查清单：**
+
+- 设备命名是否清晰
+- 网络连接是否正常
+- 语音音量是否符合环境
+- 赛事模板是否正确
 
 ## 更大规模的赛事
 

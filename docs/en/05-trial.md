@@ -9,13 +9,16 @@ permalink: /en/05-trial/
 
 For a first attempt you do not need extra hardware, and you do not need to study every setting.
 
-The current trial includes:
+## Trial allowance
 
-- 1 terminal device
-- 1 tournament that counts against quota
-- 3 days of full features
+| Item | Quota |
+|---|---|
+| Terminal devices | 1 |
+| Tournament slot | 1 (counts against quota) |
+| Features | All |
+| Duration | 3 days |
 
-The exact features and limits follow what the platform shows at registration.
+Features and limits are as shown on the platform at registration.
 
 ## What can you do in three days?
 
@@ -41,30 +44,27 @@ Focus on three questions:
 
 ## What happens when the trial ends?
 
-Under the current rules the club becomes read-only:
+The club enters **read-only mode**:
 
-- You can still sign in and view existing data.
-- You cannot create or operate tournaments or add devices.
-- Existing tournaments, themes and device settings are not deleted just because the trial ended.
-- Renewing restores write access.
-
-The exact expiry behaviour and data-retention policy follow the current terms and platform implementation.
+- ✅ You can still sign in and view existing data
+- ❌ Cannot create or operate tournaments or add devices
+- ✅ Existing tournaments, themes and device settings are not deleted
+- ✅ Renewing restores write access
 
 ## How do I renew?
 
-The current flow is for the club owner to enter a 24-character licence code in the console.
+The club owner enters a 24-character licence code in the console.
 
-Under the current rules:
+| When | Result |
+|---|---|
+| Expired club | New period starts from redemption |
+| Early renewal | New days added after existing expiry |
 
-- For an expired club, the new period starts when the renewal takes effect.
-- For an early renewal, the new days are added after the existing expiry date.
-- There is no automatic charge; renewal is always initiated by the user.
-
-Always check the licence status and expiry time shown in the console.
+No automatic charges — renewal is always initiated manually. Always check the licence status in the console.
 
 ## How many clubs can one account create?
 
-Under the current rules the first club can be created directly; additional clubs require a creation invitation code issued by the platform.
+The first club can be created directly. Additional clubs require a **creation invitation code** from the platform.
 
 ## Who should try it first?
 

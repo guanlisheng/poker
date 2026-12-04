@@ -19,11 +19,21 @@ A tournament can be as simple as a name and a blind template, or it can adjust l
 
 ## A template and a tournament are separate configurations
 
-Templates exist to reuse common tournament rules.
+| | Blind Template | Tournament |
+|---|---|---|
+| Purpose | Reuse common tournament rules | A single actual match |
+| Edit impact | Only affects newly created tournaments | Only affects this tournament |
+| Relationship | Copied once at creation | Independent of template changes |
 
-In the current design, creating a tournament copies the level structure from the template. Editing the template afterwards should not overwrite the level table of a tournament that has already started.
+```mermaid
+flowchart LR
+    A[Blind Template] -->|Copied at creation| B(Tournament A)
+    A -->|Copied at creation| C(Tournament B)
+    A -.->|Later edits| D[Does not affect existing tournaments]
+    B -.->|Adjust time / skip| E[Affects only Tournament A]
+```
 
-If a running tournament needs a longer level, adjust that tournament directly instead of editing the shared template for everyone.
+**Key point:** Once a tournament is created it is independent from the template. Changing the template will not affect already-created tournaments.
 
 ## Everyday operations during play
 
@@ -34,13 +44,16 @@ If a running tournament needs a longer level, adjust that tournament directly in
 - Quick scoring
 - Reset the tournament
 
-A reset affects the current state and related statistics, so confirm which tournament you are acting on. The exact reset behaviour follows the current version's interface.
+A reset affects the current state and related statistics — always confirm which tournament you are acting on.
 
 ## How is tournament quota counted?
 
-Club tournament quota is a licence allowance, not the total number of historical tournaments you may create.
+The club's tournament quota is the **maximum number of simultaneous tournaments**, not the total number of historical tournaments.
 
-Under the current rules, tournaments that have not started, are running or are paused count against the quota; finished or deleted tournaments free their slot. The exact statuses and deletion behaviour follow the current version.
+- **Counts against quota**: not started, running, or paused tournaments
+- **Frees a slot**: when a tournament ends
+
+If one tournament uses 1 slot, finishing it frees the slot for a new tournament.
 
 ## Suggested division of duties
 

@@ -9,66 +9,66 @@ permalink: /en/11-faq/
 
 ## The TV browser cannot open the terminal page
 
-First check the terminal address from a phone or computer.
+**First check the terminal address from a phone or computer.**
 
 If other devices can open it but the TV cannot:
 
-- Check the TV browser version.
-- Check the network connection.
-- Try a more compatible browser, or a computer or streaming box connected to the TV.
-- Check whether a browser security policy or system setting blocks the page.
+- Check the TV browser version (Chrome or Edge recommended)
+- Check the network connection
+- Try a computer or streaming box connected to the TV
+- Check whether a browser security policy or system setting blocks the page
 
 ## The terminal keeps waiting for pairing
 
-Check that the pairing information on the terminal page is still valid, then open the terminal devices page in the console and follow the prompts.
-
-If the pairing code has expired, fetch a new one the way the current terminal page provides.
+- Check that the pairing code on the terminal page is still valid
+- Open "Devices / Terminals" in the console and enter the pairing code
+- Pairing codes are **valid for 30 minutes** and can only be used once
 
 ## The countdown does not match expectations
 
-Check the system time of the server and the device, then check whether the terminal has the latest tournament state.
+1. Check the system time of the server and the device
+2. Refresh the terminal and confirm it has the latest tournament state
+3. Test that pause, resume and level changes work correctly
 
-Try refreshing the terminal and confirm that pause, resume and level changes behave correctly.
-
-If the problem persists, record the time, device model and steps so it can be investigated.
+If the issue persists, record the time, device model and steps for further investigation.
 
 ## What happens after the network drops?
 
-During an outage the terminal may be unable to fetch new tournament state. After the network returns, check that it reconnects and gets the correct level, blinds and countdown.
+The terminal keeps the last displayed frame but cannot fetch updates during an outage. It reconnects and recalibrates automatically when the network returns.
 
-Run a recovery test before production use.
+**Run a recovery test before production use.**
 
 ## Is my data still there after the trial ends?
 
-Under the current rules the club becomes read-only and existing data is not deleted just because the trial ended. The exact retention period and recovery conditions follow the current service rules.
+The club becomes **read-only**. Existing data is not deleted. You can log in to view historical data at any time. Renewing restores all operations.
 
 ## How many clubs can one account create?
 
-The first club can be created directly; additional clubs require a creation invitation code issued by the platform. The console shows the actual limits.
+The first club can be created directly. Additional clubs require a **creation invitation code** from the platform.
 
 ## Why only one device and one tournament?
 
-A new club starts with a trial allowance of one device and one tournament that counts against quota. Production quotas follow your licence.
+This is the **trial quota**: 1 terminal + 1 simultaneous tournament. Production licences remove these limits; the exact quota is confirmed at activation.
 
 ## Can one screen be reassigned to another tournament?
 
-In the current design a paired terminal can be reassigned in the console. Changing the tournament and re-pairing are two different operations.
+Yes. A paired terminal can be reassigned in the console without re-pairing.
 
 ## Can voice play on the main screen only?
 
-The current design supports per-device voice switches. Check the device settings in the console and audition the voice on the target device.
+Yes. Each terminal has its own voice switch — turn it on for the main screen, off for secondary screens. Set them separately in the console.
 
 ## Will a custom theme affect other clubs?
 
-In the current design a club theme belongs to its club. System themes are maintained by the platform; editing permissions follow the current version.
+No. Each club's theme configuration is isolated from others.
 
 ## Can the remote control affect another tournament?
 
-Remote actions should be limited to the tournament bound to the terminal. Check the binding first and correct it in the console if it is wrong.
+No. The remote can only control the tournament bound to that terminal.
 
 ## Does the licence renew automatically?
 
-Under the current rules the owner must actively redeem a licence code. The current terms and the console are authoritative.
+No. Renewal requires the club owner to **manually enter a licence code**. There is no auto-charge.
 
 [See pricing and trial details]({{ '/en/pricing/' | relative_url }})
 

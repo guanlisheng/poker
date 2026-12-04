@@ -21,6 +21,10 @@ social:
 
 theme: minima
 markdown: kramdown
+kramdown:
+  code_blocks:
+    - code_fences: true
+      span: false
 permalink: /blog/:title/
 
 plugins:

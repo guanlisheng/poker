@@ -31,11 +31,20 @@ Audition any voice in the real venue; numbers must still be intelligible in a no
 
 ## Three configuration layers
 
-- **Club default**: the voice behaviour most commonly used by the club.
-- **Single tournament**: override the club default within the supported range.
-- **Single device**: switch voice on or off for a device, useful when the main screen speaks and secondary screens stay silent.
+```mermaid
+graph LR
+    CL[Club Default]
+    TO[Single Tournament<br/>Optional override]
+    DV[Single Device<br/>On/off switch]
+    CL --> TO
+    TO --> DV
+```
 
-The exact inheritance follows the current settings interface.
+| Layer | Scope | Typical use |
+|---|---|---|
+| **Club default** | All tournaments & devices | Unified reminder time & voice |
+| **Single tournament** | Overrides club default | Temporarily disable voice for one event |
+| **Single device** | Per-device switch | Main screen on, secondary screen muted |
 
 ## Custom announcement copy
 

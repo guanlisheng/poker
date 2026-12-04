@@ -24,15 +24,28 @@ The documented styles include dashed, solid, double ring, metallic and minimal f
 
 ## Value rules
 
-The current documentation sets the value range from 1 to 99,999,999; values above 100 must have a non-zero first digit followed by zeros, such as 500, 1000 and 10000.
+| Rule | Details |
+|---|---|
+| Value range | 1 ~ 99,999,999 |
+| Values above 100 | Must be non-zero first digit followed by zeros (e.g. 500, 1000, 10000) |
 
-This avoids hard-to-recognise non-standard denominations.
+Avoid non-standard denominations like 333 or 777 that are hard to align on screen.
 
 ## Why limit the number of legends?
 
-The current product allows at most 5 chip legends, so the bottom of the screen does not become crowded.
+Maximum **5 chip legends** to avoid crowding the bottom of the screen:
 
-Choose the chips actually in play rather than adding colours for visual effect.
+```mermaid
+timeline
+    title Big-screen layout
+    section Top
+        Countdown : 4:32
+    section Middle
+        LEVEL 3
+        SB 500 / BB 1000 / Ante 100
+    section Bottom
+        Chip legend : Red 5K · Blue 1K · Green 500 · White 200 · Black 100
+```
 
 ## Per-tournament overrides
 

@@ -118,33 +118,39 @@ permalink: /en/
   </div>
 </section>
 
-
 ## From a home game to a permanent venue
 
 | Scenario | What to plan first |
 | --- | --- |
 | Home games | One TV or projector, a standard blind template, basic voice settings |
 | Small clubs | Common tournament templates, terminal assignment, chip legend and daily operations |
-| Multi-screen venues | Device and tournament planning, roles, a consistent theme and sync |
+| Multi-screen venues | Device and tournament planning, roles, consistent theme and sync |
 | Long-term operations | Licence quota, defaults, device maintenance and tournament workflow |
 
-The number of concurrent tournaments, terminals and available features depends on your current club licence.
+Concurrent tournament count, terminals and features depend on your club licence.
 
 [See venue sizing advice →]({{ '/en/04-scale/' | relative_url }})
 
 ## Three ways to drive a big screen
 
-- **Android TV app**: for venues with compatible hardware that want a permanent setup.
-- **AirPlay**: for users with Apple devices and a compatible receiver who want a quick mirror.
-- **Browser terminal**: for TVs, streaming boxes, computers and tablets with a modern browser.
+| Option | Best for | Notes |
+|---|---|---|
+| **Android TV app** | Permanent setups | Standalone app, stable |
+| **AirPlay** | Temporary casting | Uses existing Apple devices |
+| **Browser terminal** | Flexible access | Open a webpage, works on many devices |
 
-You do not need all three at one venue. Check what you already own, then pick the option with the right cost and maintenance burden.
+You don't need all three at one venue. Check what you already have, then pick the option that fits your hardware and budget.
 
 [Read the big-screen guide]({{ '/en/blog/poker-tournament-big-screen/' | relative_url }})
 
 ## A 3-day trial to check the fit
 
-The current trial includes 1 device, 1 tournament that counts against quota, and 3 days of full features.
+| Item | Quota |
+|---|---|
+| Terminals | 1 |
+| Simultaneous tournaments | 1 (counts against quota) |
+| Features | All |
+| Duration | 3 days |
 
 Use it to register, pair a terminal, create a tournament and time a real event before deciding whether to continue.
 

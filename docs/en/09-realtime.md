@@ -5,25 +5,37 @@ description: Tournament state updates, terminal sync, network recovery and multi
 permalink: /en/09-realtime/
 ---
 
-# Multi-screen sync: every terminal gets the latest state
+# Multi-screen sync: every terminal displays the latest state
 
-At a permanent venue, the main screen, the bar screen and other displays may need to show the same tournament at the same time.
+At a permanent venue, the main screen, the bar screen and other displays can all show the same tournament simultaneously.
 
-If each screen times the event independently or keeps its own state, inconsistencies are inevitable.
+## System Architecture
 
-## One tournament state
+```mermaid
+graph TD
+    S[Server<br/>Tournament State] --> C[Console<br/>Control]
+    S --> T1[Terminal A<br/>Main Screen]
+    S --> T2[Terminal B<br/>Bar Screen]
+```
 
-In the current architecture, the console and the terminals work from the tournament state on the server. Terminals fetch the latest state and display the current level, blinds and remaining time.
+Both the console and terminals read from the same tournament state on the server. After the console changes the state, terminals receive updates through **push notifications + periodic polling**.
 
-## Push notifications and state refresh
+## Dual保障: Push + Polling
 
-The current design combines push notifications with periodic state checks:
+```mermaid
+flowchart LR
+    A[State Change] --> B[Push Notification]
+    B --> C{Reached?}
+    C -- Yes --> D[Refresh Display]
+    C -- No --> E[Periodic Polling]
+    E --> F[Detect Change]
+    F --> D
+```
 
-- Terminals receive an update when the state changes.
-- Terminals refresh after fetching the latest state.
-- If a notification is missed, the next state check fetches the latest data again.
+- **Push notification**: terminals are notified immediately when the state changes
+- **Periodic polling**: fallback mechanism to catch any missed updates
 
-The actual delay depends on the network and the current implementation; "real time" does not mean zero latency under every network condition.
+Actual delay depends on network conditions; "real time" does not mean zero latency.
 
 ## Which operations affect the display?
 
@@ -39,19 +51,26 @@ Including but not limited to:
 
 The exact sync scope follows the current implementation.
 
-## What happens during a network outage?
+## Network outage and recovery
 
-Separate two questions: whether the local screen keeps displaying, and whether the correct state is restored after the network returns.
+```mermaid
+flowchart LR
+    A[Normal Sync] -->|Network Down| B[Terminal Keeps Last Frame]
+    B -->|Network Up| C[Reconnect Server]
+    C --> D[Fetch Latest State]
+    D --> E[Recalibrate Countdown & Level]
+    E --> A
+```
 
-During an outage a terminal may be unable to fetch new information. It should reconnect and recalibrate afterwards.
+During an outage the terminal holds the last displayed frame but cannot fetch updates. After the network recovers it reconnects and recalibrates automatically.
 
-Before production deployment, actually test:
+**Recommended outage test:**
 
-1. Disconnect the terminal network temporarily.
-2. Change the test tournament state in the console or on the server.
-3. Restore the network.
-4. Confirm that the terminal fetches the latest state.
-5. Check that the countdown, level and blinds match.
+1. Temporarily disconnect the terminal network
+2. Change the test tournament state in the console (e.g. skip a level)
+3. Restore the network
+4. Confirm the terminal fetches the latest state
+5. Check that the countdown, level and blinds match
 
 ## Why does explicit device binding matter?
 

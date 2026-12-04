@@ -11,9 +11,20 @@ The biggest risk at a live event is not a countdown that is a few seconds short,
 
 ## Timing anchored to the level end time
 
-In the current design, the server keeps the tournament state and the timing information for the current level, and each terminal calculates the remaining time from the target moment.
+The server maintains the tournament state and the **target end time** for each level; terminals calculate the remaining time from this fixed moment.
 
-This differs from a simple timer that subtracts one second per tick in the browser: after a reload or a state refresh, the terminal recalculates the countdown from the latest timing information.
+```mermaid
+graph LR
+    S[Server<br/>Level target times]
+    T1[Terminal A — Main screen<br/>4:32 left]
+    T2[Terminal B — Bar screen<br/>4:32 left]
+    S --> T1
+    S --> T2
+```
+
+After a refresh or reconnection, each terminal fetches the target time and **recalculates the countdown**, so no cumulative drift occurs.
+
+> **How this differs from a normal timer:** A regular timer counts down by one per second. After a network interruption it may have already lost time. Xigua Daping recalculates from the fixed target moment every time, avoiding this drift.
 
 ## Common operations
 
@@ -24,9 +35,9 @@ This differs from a simple timer that subtracts one second per tick in the brows
 
 ## What happens after the network recovers?
 
-The terminal has to reconnect and fetch the latest state. Whether the screen keeps running during an outage, how much it shows, and how long recovery takes depend on the current terminal implementation and the network.
+The terminal reconnects and fetches the latest state, auto-calibrating upon reconnection.
 
-Run a network-recovery test before a real event instead of judging reliability from a demo environment.
+Run a network-recovery test before a real event.
 
 ## Pre-event checklist
 

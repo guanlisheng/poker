@@ -1,0 +1,14 @@
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+  mermaid.initialize({
+    startOnLoad: false,
+    theme: 'default',
+    securityLevel: 'loose',
+  });
+  // kramdown renders ```mermaid as <div class="language-mermaid">
+  // mermaid v11 default selector is ".mermaid", so we extend it
+  mermaid.run({
+    querySelector: '.mermaid, .language-mermaid',
+    suppressErrors: true,
+  });
+</script>

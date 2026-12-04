@@ -7,7 +7,7 @@ permalink: /en/contact/
 
 # Contact
 
-Whether you need a licence, help after a trial expires, terminal pairing support, or want to report a product issue, use any of the channels below.
+For licence inquiries, trial renewal, terminal pairing or product feedback, use any of the channels below.
 
 ## WeChat
 

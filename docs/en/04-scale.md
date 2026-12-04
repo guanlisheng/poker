@@ -24,6 +24,20 @@ Home games need a clear clock and simple operation; you do not have to configure
 
 **Standardise your common settings first.**
 
+```mermaid
+graph LR
+    subgraph _small[Small Club]
+        direction TB
+        T1[Main screen<br/>Tournament A]
+        T2[Bar screen<br/>Tournament A]
+    end
+    style _small fill:none,stroke:none
+    style T1 fill:#f1f8e9,stroke:#1769aa,color:#101828
+    style T2 fill:#f1f8e9,stroke:#1769aa,color:#101828
+```
+
+1–2 terminals · 1–3 parallel tournaments
+
 - Save frequently used blind structures as templates.
 - Agree on a chip legend and a default theme.
 - Give the main screen, bar screen and other devices clear names.
@@ -35,7 +49,24 @@ If you need to run several tournaments at once, confirm that your licence suppor
 
 **Plan the tournament-to-terminal mapping first.**
 
-For example, the main area shows tournament A and another area shows tournament B. Each terminal should be explicitly bound to its target tournament in the console, so staff do not pick the wrong one under pressure.
+```mermaid
+graph TB
+    subgraph _venue[Multi-screen Venue]
+        direction LR
+        T1[Main screen<br/>Tournament A]
+        T2[Area B<br/>Tournament B]
+    end
+    C[Console<br/>Control panel]
+    style _venue fill:none,stroke:none
+    style T1 fill:#f1f8e9,stroke:#1769aa,color:#101828
+    style T2 fill:#f1f8e9,stroke:#1769aa,color:#101828
+    style C fill:#e8f5e9,stroke:#42652e,color:#101828
+
+    C --> T1
+    C --> T2
+```
+
+Each terminal should be explicitly bound to its target tournament in the console, so staff do not pick the wrong one under pressure.
 
 Add device naming, network checks, voice volume and tournament templates to the pre-event checklist.
 
@@ -59,7 +90,7 @@ For multiple clubs, long series or many terminals, focus on:
 | Several people managing together | Whether the roles match the floor duties |
 | Long-term permanent setup | Stability and maintenance cost of the browser or TV app |
 
-The current trial covers one device and one tournament that counts against quota. Device and tournament limits for production use follow your actual licence.
+The trial includes 1 device and 1 tournament slot. Production limits depend on your licence.
 
 [Learn about trial rules]({{ '/en/05-trial/' | relative_url }})
 

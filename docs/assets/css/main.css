@@ -174,21 +174,50 @@ a:hover {
   height: auto;
 }
 
-.prose table {
+.prose table,
+.page-article table {
   display: block;
   max-width: 100%;
   overflow-x: auto;
   border-collapse: collapse;
+  margin: 1.5em 0;
 }
 
 .prose th,
-.prose td {
+.prose td,
+.page-article th,
+.page-article td {
   padding: 10px 12px;
   border: 1px solid var(--color-border);
   text-align: left;
 }
 
-.prose th {
+.prose th,
+.page-article th {
+  background: var(--color-surface);
+}
+
+/* Landing page tables are siblings of <section> elements under .wrapper */
+.wrapper > h2 + table,
+.wrapper > table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 1.5em 0;
+}
+
+.wrapper > h2 + table th,
+.wrapper > h2 + table td,
+.wrapper > table th,
+.wrapper > table td {
+  padding: 10px 12px;
+  border: 1px solid var(--color-border);
+  text-align: left;
+}
+
+.wrapper > h2 + table th,
+.wrapper > table th {
   background: var(--color-surface);
 }
 

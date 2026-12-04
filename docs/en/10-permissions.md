@@ -7,45 +7,60 @@ permalink: /en/10-permissions/
 
 # Team collaboration: different people, different jobs
 
-Tournament management needs an accurate clock, but also protection against accidental changes.
+Tournament management requires two things: accurate timing and protection against accidental changes.
 
-At a permanent venue, the owner, the day-to-day operator and the read-only member usually have different responsibilities.
+```mermaid
+graph TB
+    subgraph Club[Club]
+        O[Owner<br/>Full permissions<br/>Licence & members]
+        Op[Operator<br/>Tournament ops<br/>Devices & daily tasks]
+        R[Read-only<br/>View info]
+    end
+    style Club fill:none,stroke:none
+    style O fill:#f1f8e9,stroke:#1769aa,color:#101828
+    style Op fill:#fff3e0,stroke:#e67e22,color:#101828
+    style R fill:#f5f5f5,stroke:#9e9e9e,color:#424242
+
+    Club --- O
+    Club --- Op
+    Club --- R
+```
 
 ## Owner
 
-In the current design the owner manages club-level settings and licensing, including:
+Full management permissions for the club:
 
-- Basic club information
-- Default blind templates, themes, voice and legend
-- Member management
-- Licence redemption
+- Basic club settings
+- Default blind templates, themes, voice and chip legend
+- Member add & role changes
+- Licence code redemption
 - Club resource management
-
-The exact rights follow the current version.
 
 ## Day-to-day operators
 
-Suited to the manager on duty, shift staff or other authorised members who run events.
+Suitable for the manager on duty, shift staff or other authorised members.
 
-Within the supported range they can create tournaments, operate them, assign devices and handle routine settings.
+Can execute:
 
-Club defaults, member management and licensing should not be open to every operator by default.
+- Create tournaments, adjust matches (start/pause/skip levels)
+- Terminal device assignment
+- Temporary per-tournament config changes
+
+**Cannot execute:** club-level config, member management, licence codes. These are owner-only.
 
 ## Read-only members
 
-Read-only members are suited to viewing tournament information and terminal status without changing the tournament state.
+Can view tournament info and terminal status but cannot modify any match data.
 
-If you want to give partners or others view access, confirm the current account role and the visible data range first.
+Suitable for people who need to follow progress without participating in operations.
 
 ## Access after expiry
 
-Under the current rules the club becomes read-only after the licence expires. The pages and actions available follow the actual server-side permission checks.
+After the licence expires, the club enters **read-only mode**: you can log in and view all data, but cannot create or edit tournaments or devices. Renewing restores full write permissions.
 
 ## Multi-club isolation
 
-If one account joins several clubs, permissions should be evaluated against the currently selected club.
-
-Data and devices from different clubs must not mix just because they share an account.
+One account can join multiple clubs. Permissions for each club are evaluated independently; data does not mix.
 
 ## Device control boundaries
 

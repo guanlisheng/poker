@@ -7,16 +7,27 @@ permalink: /en/user-guide/
 
 # Quick start
 
-From your first sign-in to a running big-screen clock, follow these steps in order.
+From your first sign-in to a running big-screen clock, follow these steps.
+
+```mermaid
+flowchart TD
+    A[Sign up] --> B[Create Club]
+    B --> C[Install Terminal APK]
+    C --> D[Get Pairing Code]
+    D --> E[Bind Device in Console]
+    E --> F[Assign Terminal to Tournament]
+    F --> G[Create Tournament]
+    G --> H[Start Clock]
+```
 
 ## Before you start
 
-Prepare the following:
-
-- An account that can sign in to the tournament console.
-- An Android TV, streaming box or other Android device that can install the terminal APK.
-- A stable network connection.
-- A blind level template that suits this event.
+| Item | Description |
+|---|---|
+| Account | Can sign in to the tournament console |
+| Display device | Android TV / streaming box (for terminal APK) |
+| Network | Stable Wi-Fi or wired connection |
+| Blind template | System default or club-saved template |
 
 ## Step 1: Enter a club
 

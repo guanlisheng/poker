@@ -32,7 +32,7 @@ Do not just click around the console; complete a full run:
 4. Check that the blinds, countdown and tournament details are clear.
 5. Test pause, resume, level changes and anything else you need.
 
-If the venue has several TVs or needs to run tournaments in parallel, confirm the device and tournament allowance of the production licence before buying.
+If the venue has several TVs or needs to run tournaments in parallel, confirm the device and tournament allowance of the production licence before purchasing.
 
 ## Licence plans
 
@@ -124,7 +124,7 @@ If you are unsure, match the plan to how you actually use the product:
 - **Only short events:** look at the weekly licence.
 - **Games every month:** consider the monthly licence.
 - **Long-term operations:** consider the two-year licence after validating the trial.
-- **Several terminals or parallel tournaments:** confirm the production allowance before buying.
+- **Several terminals or parallel tournaments:** confirm the production allowance before purchasing.
 
 Do not choose on price alone. Confirming that the product fits your venue and workflow usually matters more than the licence length.
 

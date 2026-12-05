@@ -6,31 +6,29 @@
 
 <footer class="site-footer">
   <div class="wrapper footer-inner">
-    <div>
+    <div class="footer-brand">
       <strong>{% if lang == 'en' %}Xigua Daping{% else %}{{ site.title | escape }}{% endif %}</strong>
       <p>{% if lang == 'en' %}Clearer blind timing, calmer live events.{% else %}让比赛计时更清晰，让现场管理更简单。{% endif %}</p>
     </div>
 
-    <nav aria-label="{% if lang == 'en' %}Footer navigation{% else %}页脚导航{% endif %}">
-      <a href="{{ prefix | append: '/' | relative_url }}">{% if lang == 'en' %}Home{% else %}首页{% endif %}</a>
-      <a href="{{ prefix | append: '/user-guide/' | relative_url }}">{% if lang == 'en' %}Quick start{% else %}快速入门{% endif %}</a>
-      <a href="{{ prefix | append: '/blog/' | relative_url }}">{% if lang == 'en' %}Blog{% else %}产品动态{% endif %}</a>
+    <nav class="footer-nav" aria-label="{% if lang == 'en' %}Footer navigation{% else %}页脚导航{% endif %}">
+      <a href="{{ home_url | relative_url }}">{% if lang == 'en' %}Home{% else %}首页{% endif %}</a>
+      <a href="{{ prefix | append: '/04-scale/' | relative_url }}">{% if lang == 'en' %}Solutions{% else %}解决方案{% endif %}</a>
+      <a href="{{ prefix | append: '/user-guide/' | relative_url }}">{% if lang == 'en' %}Quick Start{% else %}快速入门{% endif %}</a>
+      <a href="{{ prefix | append: '/blog/' | relative_url }}">{% if lang == 'en' %}Blog{% else %}动态{% endif %}</a>
       <a href="{{ prefix | append: '/pricing/' | relative_url }}">{% if lang == 'en' %}Pricing{% else %}定价{% endif %}</a>
       <a href="{{ prefix | append: '/11-faq/' | relative_url }}">{% if lang == 'en' %}FAQ{% else %}常见问题{% endif %}</a>
       <a href="{{ prefix | append: '/contact/' | relative_url }}">{% if lang == 'en' %}Contact{% else %}联系我们{% endif %}</a>
-      <a href="{{ prefix | append: '/privacy/' | relative_url }}">{% if lang == 'en' %}Privacy{% else %}隐私说明{% endif %}</a>
     </nav>
   </div>
 
   <div class="wrapper footer-legal">
-    <p>
-      {% if lang == 'en' %}
-        Xigua Daping is for live tournament timing, display and related management.
-        Actual features follow the current release.
-      {% else %}
-        本产品用于线下赛事计时、信息展示及相关管理。
-        实际功能以当前发布版本为准。
-      {% endif %}
-    </p>
+    {% if lang == 'en' %}
+      <p>Xigua Daping is for live tournament timing, display and related management. Actual features follow the current release.</p>
+      <p>© {{ "now" | date: "%Y" }} {{ site.title | escape }}. All rights reserved.</p>
+    {% else %}
+      <p>本产品用于线下扑克赛事计时、信息展示及相关管理。实际功能以当前发布版本为准。</p>
+      <p>© {{ "now" | date: "%Y" }} {{ site.title | escape }}。保留所有权利。</p>
+    {% endif %}
   </div>
 </footer>

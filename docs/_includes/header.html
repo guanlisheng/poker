@@ -12,15 +12,19 @@
       <span>{% if lang == 'en' %}Xigua Daping{% else %}{{ site.title | escape }}{% endif %}</span>
     </a>
 
+    <button class="nav-toggle" type="button" aria-label="{% if lang == 'en' %}Toggle navigation{% else %}切换导航{% endif %}" aria-expanded="false">
+      <span class="nav-toggle-icon"></span>
+    </button>
+
     <nav class="site-nav" aria-label="{% if lang == 'en' %}Main navigation{% else %}主导航{% endif %}">
       <a href="{{ home_url | relative_url }}"
-         {% if page.url == home_url %}aria-current="page"{% endif %}>
+         {% if page.url == home_url or page.url == prefix %}aria-current="page"{% endif %}>
         {% if lang == 'en' %}Home{% else %}首页{% endif %}
       </a>
 
-      <a href="{{ prefix | append: '/user-guide/' | relative_url }}"
-         {% if page.url contains 'user-guide' %}aria-current="page"{% endif %}>
-        {% if lang == 'en' %}Quick start{% else %}快速入门{% endif %}
+      <a href="{{ prefix | append: '/04-scale/' | relative_url }}"
+         {% if page.url contains 'scale' %}aria-current="page"{% endif %}>
+        {% if lang == 'en' %}Solutions{% else %}解决方案{% endif %}
       </a>
 
       <a href="{{ prefix | append: '/01-clock/' | relative_url }}"
@@ -28,9 +32,9 @@
         {% if lang == 'en' %}Features{% else %}产品功能{% endif %}
       </a>
 
-      <a href="{{ prefix | append: '/03-terminal/' | relative_url }}"
-         {% if page.url contains '03-terminal' %}aria-current="page"{% endif %}>
-        {% if lang == 'en' %}Big screen{% else %}大屏方案{% endif %}
+      <a href="{{ prefix | append: '/pricing/' | relative_url }}"
+         {% if page.url contains 'pricing' %}aria-current="page"{% endif %}>
+        {% if lang == 'en' %}Pricing{% else %}定价{% endif %}
       </a>
 
       <a href="{{ prefix | append: '/blog/' | relative_url }}"
@@ -38,14 +42,9 @@
         {% if lang == 'en' %}Blog{% else %}动态{% endif %}
       </a>
 
-      <a href="{{ prefix | append: '/pricing/' | relative_url }}"
-         {% if page.url contains 'pricing' %}aria-current="page"{% endif %}>
-        {% if lang == 'en' %}Pricing{% else %}定价{% endif %}
-      </a>
-
-      <a href="{{ prefix | append: '/contact/' | relative_url }}"
-         {% if page.url contains 'contact' %}aria-current="page"{% endif %}>
-        {% if lang == 'en' %}Contact{% else %}联系{% endif %}
+      <a href="{{ prefix | append: '/user-guide/' | relative_url }}"
+         {% if page.url contains 'user-guide' %}aria-current="page"{% endif %}>
+        {% if lang == 'en' %}Quick Start{% else %}快速入门{% endif %}
       </a>
 
       {% if lang == 'en' %}
@@ -56,8 +55,21 @@
 
       <a class="nav-cta"
          href="https://poker.nkucyd.cn/">
-        {% if lang == 'en' %}Get started{% else %}开始使用{% endif %}
+        {% if lang == 'en' %}Get Started{% else %}免费试用{% endif %}
       </a>
     </nav>
   </div>
 </header>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    var toggle = document.querySelector('.nav-toggle');
+    var nav = document.querySelector('.site-nav');
+    if (!toggle || !nav) return;
+    toggle.addEventListener('click', function() {
+      var expanded = this.getAttribute('aria-expanded') === 'true';
+      this.setAttribute('aria-expanded', String(!expanded));
+      nav.classList.toggle('nav-open');
+    });
+  });
+</script>

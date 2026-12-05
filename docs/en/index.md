@@ -1,37 +1,38 @@
 ---
 layout: default
-title: Xigua Daping | Blind clock & tournament management
-description: Blind clock and multi-screen management for live poker tournaments. Show tournament progress on any TV, and run setup, terminal pairing and live control from the console.
+title: Xigua Daping | Blind clock & multi-screen tournament display
+description: Blind clock and multi-screen management for live poker tournaments. Show tournament progress on any TV, pair terminals, and run events from a central console.
 permalink: /en/
 ---
 
 <section class="home-hero">
   <div class="home-hero-copy">
-    <p class="home-eyebrow">POKER TOURNAMENT MANAGEMENT</p>
+    <span class="home-eyebrow">POKER TOURNAMENT DISPLAY SYSTEM</span>
 
-    <h1>One screen to run the whole tournament.</h1>
+    <h1>One screen, one complete tournament.</h1>
 
     <p class="home-hero-lead">
       Xigua Daping is a blind clock and multi-screen management tool for live poker events.
-      From creating a tournament and pairing TV terminals to multi-screen sync and voice prompts,
+      From creating tournaments and pairing TV terminals to multi-screen sync and voice prompts,
       it keeps the clock visible and the floor calm.
     </p>
 
     <div class="home-hero-actions">
       <a class="button button-primary"
          href="https://poker.nkucyd.cn/">
-        Open the console <span aria-hidden="true">→</span>
+        Open Console <span aria-hidden="true">→</span>
       </a>
       <a class="button button-secondary"
          href="{{ '/en/pricing/' | relative_url }}">
-        See the 3-day trial
+        Try Free for 3 Days
       </a>
     </div>
 
     <div class="home-hero-points">
       <span>Blind clock</span>
       <span>Multi-screen sync</span>
-      <span>TV and browser terminals</span>
+      <span>TV &amp; browser terminals</span>
+      <span>Voice announcements</span>
     </div>
   </div>
 
@@ -52,7 +53,7 @@ permalink: /en/
         type="video/mp4">
       Your browser does not support embedded video.
       <a href="{{ '/media/poker-introduction.mp4' | relative_url }}">
-        Open the demo video directly
+        Play demo video directly
       </a>
     </video>
 
@@ -66,10 +67,11 @@ permalink: /en/
   </div>
 </section>
 
-<section class="home-features">
+<!-- Section 2: Core Features -->
+<section class="wrapper home-features">
   <div class="home-section-heading">
-    <p class="home-eyebrow">BUILT FOR LIVE EVENTS</p>
-    <h2>A calmer tournament floor</h2>
+    <span class="home-eyebrow">CORE FEATURES</span>
+    <h2>Built for live events</h2>
     <p>Put the information that matters where it belongs.</p>
   </div>
 
@@ -91,7 +93,7 @@ permalink: /en/
     <a class="home-feature-card" href="{{ '/en/03-terminal/' | relative_url }}">
       <span class="home-feature-number">03</span>
       <h3>Flexible big screens</h3>
-      <p>Use an Android TV, AirPlay or a browser terminal, whichever fits your hardware.</p>
+      <p>Use an Android TV, AirPlay or a browser terminal — whichever fits your hardware.</p>
       <span class="home-feature-link">See connection options →</span>
     </a>
 
@@ -105,7 +107,7 @@ permalink: /en/
     <a class="home-feature-card" href="{{ '/en/07-voice/' | relative_url }}">
       <span class="home-feature-number">05</span>
       <h3>Voice announcements</h3>
-      <p>Pre-level reminders and post-level announcements cut repeated calls for the clock.</p>
+      <p>Pre-level reminders and post-level announcements cut repeated calls from the floor.</p>
       <span class="home-feature-link">About voice announcements →</span>
     </a>
 
@@ -118,104 +120,237 @@ permalink: /en/
   </div>
 </section>
 
-## From a home game to a permanent venue
+<!-- Section 3: Solutions by Venue -->
+<section class="home-solutions">
+  <div class="wrapper">
+    <div class="home-section-heading">
+      <span class="home-eyebrow">SOLUTIONS BY VENUE</span>
+      <h2>The right setup for your venue</h2>
+      <p>Whether it's one tournament or several running in parallel, Xigua Daping scales to your needs.</p>
+    </div>
 
-| Scenario | What to plan first |
-| --- | --- |
-| Home games | One TV or projector, a standard blind template, basic voice settings |
-| Small clubs | Common tournament templates, terminal assignment, chip legend and daily operations |
-| Multi-screen venues | Device and tournament planning, roles, consistent theme and sync |
-| Long-term operations | Licence quota, defaults, device maintenance and tournament workflow |
+    <div class="home-solutions-grid">
+      <a class="home-solution-card" href="{{ '/en/04-scale/' | relative_url }}">
+        <div class="home-solution-icon">🏠</div>
+        <h3>Home Games</h3>
+        <p>One TV or projector, standard blind template and basic voice settings — everything you need to start.</p>
+        <span class="home-solution-link">Learn more →</span>
+      </a>
 
-Concurrent tournament count, terminals and features depend on your club licence.
+      <a class="home-solution-card" href="{{ '/en/04-scale/' | relative_url }}">
+        <div class="home-solution-icon">🃏</div>
+        <h3>Small Clubs</h3>
+        <p>Tournament templates, terminal assignment, chip legends and day-to-day operations.</p>
+        <span class="home-solution-link">Learn more →</span>
+      </a>
 
-[See venue sizing advice →]({{ '/en/04-scale/' | relative_url }})
+      <a class="home-solution-card" href="{{ '/en/04-scale/' | relative_url }}">
+        <div class="home-solution-icon">🏟️</div>
+        <h3>Multi-screen Venues</h3>
+        <p>Device &amp; tournament planning, role management, unified themes and multi-screen sync.</p>
+        <span class="home-solution-link">Learn more →</span>
+      </a>
+    </div>
+  </div>
+</section>
 
-## Three ways to drive a big screen
+<!-- Section 4: Customer Story -->
+<section class="wrapper home-story">
+  <div class="home-section-heading">
+    <span class="home-eyebrow">CUSTOMER STORY</span>
+    <h2>Real venues, real use</h2>
+  </div>
 
-| Option | Best for | Notes |
-|---|---|---|
-| **Android TV app** | Permanent setups | Standalone app, stable |
-| **AirPlay** | Temporary casting | Uses existing Apple devices |
-| **Browser terminal** | Flexible access | Open a webpage, works on many devices |
+  <div class="home-story-card">
+    <div>
+      <p class="home-story-quote">
+        Fat Fish Club has been using Xigua Daping since October 2026, running
+        <span class="home-story-highlight">5 TV screens simultaneously across 5 tournaments</span>.
+      </p>
+      <p class="home-story-desc">
+        From one display to five, Fat Fish Club validated Xigua Daping in a real-world environment with multiple concurrent events. Each tournament runs independently, each TV shows its own event — players simply look up to see their progress.
+      </p>
+      <a class="home-story-link" href="{{ '/en/blog/fat-fish-club-xigua-daping-case-study/' | relative_url }}">
+        Read the full case study <span aria-hidden="true">→</span>
+      </a>
+    </div>
 
-You don't need all three at one venue. Check what you already have, then pick the option that fits your hardware and budget.
+    <div class="home-story-images">
+      <img src="{{ '/assets/images/fat-fish-club-03.jpg' | relative_url }}" alt="Fat Fish Club tournament floor" loading="lazy">
+      <img src="{{ '/assets/images/fat-fish-club-01.jpg' | relative_url }}" alt="Fat Fish Club champion moment" loading="lazy">
+    </div>
+  </div>
+</section>
 
-[Read the big-screen guide]({{ '/en/blog/poker-tournament-big-screen/' | relative_url }})
+<!-- Section 5: Stats -->
+<section class="wrapper home-stats">
+  <div class="home-stat">
+    <span class="home-stat-number">3 Days</span>
+    <span class="home-stat-label">Free Trial</span>
+  </div>
+  <div class="home-stat">
+    <span class="home-stat-number">6+</span>
+    <span class="home-stat-label">Core Features</span>
+  </div>
+  <div class="home-stat">
+    <span class="home-stat-number">3 Ways</span>
+    <span class="home-stat-label">Terminal Access</span>
+  </div>
+  <div class="home-stat">
+    <span class="home-stat-number">1+ Screens</span>
+    <span class="home-stat-label">Flexible Scaling</span>
+  </div>
+</section>
 
-## A 3-day trial to check the fit
+<!-- Section 6: How It Works -->
+<section class="wrapper">
+  <div class="home-section-heading">
+    <span class="home-eyebrow">HOW IT WORKS</span>
+    <h2>Start your first tournament in four steps</h2>
+    <p>From registration to timing — the full setup flow.</p>
+  </div>
 
-| Item | Quota |
-|---|---|
-| Terminals | 1 |
-| Simultaneous tournaments | 1 (counts against quota) |
-| Features | All |
-| Duration | 3 days |
+  <div class="home-feature-grid">
+    <div class="home-feature-card">
+      <span class="home-feature-number">1</span>
+      <h3>Enter a club</h3>
+      <p>Sign in or register on the console, create your club or join with an invitation code.</p>
+    </div>
 
-Use it to register, pair a terminal, create a tournament and time a real event before deciding whether to continue.
+    <div class="home-feature-card">
+      <span class="home-feature-number">2</span>
+      <h3>Prepare a terminal</h3>
+      <p>Install the terminal app on an Android TV or streaming box and get the pairing code.</p>
+    </div>
 
-[See trial and pricing rules →]({{ '/en/pricing/' | relative_url }})
+    <div class="home-feature-card">
+      <span class="home-feature-number">3</span>
+      <h3>Bind the device</h3>
+      <p>Enter the pairing code in the console to bind the terminal, then assign it to a tournament.</p>
+    </div>
 
-## Start a tournament in four steps
+    <div class="home-feature-card">
+      <span class="home-feature-number">4</span>
+      <h3>Create &amp; start</h3>
+      <p>Choose a blind template, theme and terminal, verify the display and start the clock.</p>
+    </div>
+  </div>
 
-### 1. Sign in and enter a club
+  <div style="text-align:center; margin-top: 28px;">
+    <a class="button button-secondary" href="{{ '/en/user-guide/' | relative_url }}">View full user guide →</a>
+  </div>
+</section>
 
-Sign in to or register on the tournament console, then create your club,
-or use an invitation code from the club owner.
+<!-- Section 7: FAQ Preview -->
+<section class="wrapper home-faq-preview">
+  <div class="home-section-heading">
+    <span class="home-eyebrow">FAQ</span>
+    <h2>Frequently asked questions</h2>
+  </div>
 
-[About clubs and member roles →]({{ '/en/10-permissions/' | relative_url }})
+  <div class="home-faq-list">
+    <div class="home-faq-item">
+      <h3>Will my data be lost when the trial expires?</h3>
+      <p>No. After the trial you enter read-only mode — all existing data is preserved. Renew to restore full access immediately.</p>
+    </div>
+    <div class="home-faq-item">
+      <h3>Can one TV show multiple tournaments?</h3>
+      <p>A single terminal can only be bound to one tournament at a time. For multiple concurrent events, use multiple terminals.</p>
+    </div>
+    <div class="home-faq-item">
+      <h3>What happens if the network goes down?</h3>
+      <p>The terminal keeps displaying the last known state and reconnects automatically when the network returns.</p>
+    </div>
+    <div class="home-faq-item">
+      <h3>Does licensing auto-renew or auto-charge?</h3>
+      <p>No. Renewal requires manually entering an authorization code — there is no automatic billing.</p>
+    </div>
+  </div>
 
-### 2. Prepare a big screen terminal
+  <div class="home-faq-more">
+    <a class="button button-secondary" href="{{ '/en/11-faq/' | relative_url }}">View all FAQs →</a>
+  </div>
+</section>
 
-Install the terminal APK on an Android TV or streaming box,
-open it with a network connection and wait for the pairing QR code and six-digit code.
+<!-- Section 8: Final CTA -->
+<section class="wrapper">
+  <div class="home-final-cta">
+    <h2>Start with one screen and run a tournament</h2>
+    <p>Begin with the browser terminal, pair a device, assign a tournament and test the countdown. Whether to upgrade depends on your actual needs.</p>
+    <a class="button button-accent" href="https://poker.nkucyd.cn/">
+      Open Console &amp; Try Free <span aria-hidden="true">→</span>
+    </a>
+  </div>
+</section>
 
-[Terminal setup and pairing guide →]({{ '/en/03-terminal/' | relative_url }})
+<!-- Section 9: Documentation Overview -->
+<section class="wrapper" style="margin-bottom: 40px;">
+  <div class="home-section-heading">
+    <span class="home-eyebrow">DOCUMENTATION</span>
+    <h2>All product documentation</h2>
+  </div>
 
-### 3. Add the device
+  <div style="max-width:760px; margin:0 auto; display:grid; gap:8px;">
+    <a href="{{ '/en/01-clock/' | relative_url }}" style="padding:14px 18px; border:1px solid var(--color-border-light); border-radius:var(--radius-sm); display:flex; justify-content:space-between; align-items:center; color:var(--color-text); transition:background .15s ease;">
+      <span style="font-weight:600;">Blind clock</span><span style="color:var(--color-muted); font-size:.85rem;">Countdown, pause/resume &amp; calibration →</span>
+    </a>
+    <a href="{{ '/en/02-tournament/' | relative_url }}" style="padding:14px 18px; border:1px solid var(--color-border-light); border-radius:var(--radius-sm); display:flex; justify-content:space-between; align-items:center; color:var(--color-text); transition:background .15s ease;">
+      <span style="font-weight:600;">Tournament management</span><span style="color:var(--color-muted); font-size:.85rem;">Templates, creation &amp; live ops →</span>
+    </a>
+    <a href="{{ '/en/03-terminal/' | relative_url }}" style="padding:14px 18px; border:1px solid var(--color-border-light); border-radius:var(--radius-sm); display:flex; justify-content:space-between; align-items:center; color:var(--color-text); transition:background .15s ease;">
+      <span style="font-weight:600;">Terminal setup</span><span style="color:var(--color-muted); font-size:.85rem;">TVs, projectors &amp; pairing guide →</span>
+    </a>
+    <a href="{{ '/en/04-scale/' | relative_url }}" style="padding:14px 18px; border:1px solid var(--color-border-light); border-radius:var(--radius-sm); display:flex; justify-content:space-between; align-items:center; color:var(--color-text); transition:background .15s ease;">
+      <span style="font-weight:600;">Venue sizing</span><span style="color:var(--color-muted); font-size:.85rem;">Home games, clubs &amp; multi-screen →</span>
+    </a>
+    <a href="{{ '/en/05-trial/' | relative_url }}" style="padding:14px 18px; border:1px solid var(--color-border-light); border-radius:var(--radius-sm); display:flex; justify-content:space-between; align-items:center; color:var(--color-text); transition:background .15s ease;">
+      <span style="font-weight:600;">New user trial</span><span style="color:var(--color-muted); font-size:.85rem;">Quota, expiry &amp; renewal →</span>
+    </a>
+    <a href="{{ '/en/06-themes/' | relative_url }}" style="padding:14px 18px; border:1px solid var(--color-border-light); border-radius:var(--radius-sm); display:flex; justify-content:space-between; align-items:center; color:var(--color-text); transition:background .15s ease;">
+      <span style="font-weight:600;">Themes &amp; visuals</span><span style="color:var(--color-muted); font-size:.85rem;">Screen layouts &amp; custom themes →</span>
+    </a>
+    <a href="{{ '/en/07-voice/' | relative_url }}" style="padding:14px 18px; border:1px solid var(--color-border-light); border-radius:var(--radius-sm); display:flex; justify-content:space-between; align-items:center; color:var(--color-text); transition:background .15s ease;">
+      <span style="font-weight:600;">Voice announcements</span><span style="color:var(--color-muted); font-size:.85rem;">Level reminders, options &amp; mute →</span>
+    </a>
+    <a href="{{ '/en/08-chips/' | relative_url }}" style="padding:14px 18px; border:1px solid var(--color-border-light); border-radius:var(--radius-sm); display:flex; justify-content:space-between; align-items:center; color:var(--color-text); transition:background .15s ease;">
+      <span style="font-weight:600;">Chips &amp; legend</span><span style="color:var(--color-muted); font-size:.85rem;">Chip colours, values &amp; rules →</span>
+    </a>
+    <a href="{{ '/en/09-realtime/' | relative_url }}" style="padding:14px 18px; border:1px solid var(--color-border-light); border-radius:var(--radius-sm); display:flex; justify-content:space-between; align-items:center; color:var(--color-text); transition:background .15s ease;">
+      <span style="font-weight:600;">Multi-screen sync</span><span style="color:var(--color-muted); font-size:.85rem;">State updates, recovery &amp; coordination →</span>
+    </a>
+    <a href="{{ '/en/10-permissions/' | relative_url }}" style="padding:14px 18px; border:1px solid var(--color-border-light); border-radius:var(--radius-sm); display:flex; justify-content:space-between; align-items:center; color:var(--color-text); transition:background .15s ease;">
+      <span style="font-weight:600;">Team collaboration</span><span style="color:var(--color-muted); font-size:.85rem;">Roles and club isolation →</span>
+    </a>
+    <a href="{{ '/en/11-faq/' | relative_url }}" style="padding:14px 18px; border:1px solid var(--color-border-light); border-radius:var(--radius-sm); display:flex; justify-content:space-between; align-items:center; color:var(--color-text); transition:background .15s ease;">
+      <span style="font-weight:600;">FAQ</span><span style="color:var(--color-muted); font-size:.85rem;">Pairing, network loss &amp; licensing →</span>
+    </a>
+    <a href="{{ '/en/pricing/' | relative_url }}" style="padding:14px 18px; border:1px solid var(--color-border-light); border-radius:var(--radius-sm); display:flex; justify-content:space-between; align-items:center; color:var(--color-text); transition:background .15s ease;">
+      <span style="font-weight:600;">Pricing &amp; trial</span><span style="color:var(--color-muted); font-size:.85rem;">Trial quota, plans &amp; renewal →</span>
+    </a>
+  </div>
+</section>
 
-Open "Devices / Terminals" in the console, scan the QR code or enter the pairing code.
-Once bound, pick the terminal when creating a tournament.
+<!-- Recent Blog Posts -->
+<section class="wrapper" style="margin-bottom: 40px;">
+  <div class="home-section-heading">
+    <span class="home-eyebrow">LATEST UPDATES</span>
+    <h2>Product updates</h2>
+  </div>
 
-Note: the pairing code is valid for 30 minutes and can only be used once.
+  <ul class="post-list" style="max-width:760px; margin:0 auto;">
+    {% for post in site.posts limit:3 %}
+    {% if post.lang == 'en' or page.lang == 'en' %}
+    <li>
+      <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+      <span class="post-date" style="float:right;">{{ post.date | date: "%Y-%m-%d" }}</span>
+    </li>
+    {% endif %}
+    {% endfor %}
+  </ul>
 
-### 4. Create a tournament and start the clock
-
-Create a tournament, choose a blind level template, theme and terminal.
-Check the tournament details and the big screen, then start the clock from the console.
-
-[About creating and controlling tournaments →]({{ '/en/02-tournament/' | relative_url }})
-
----
-
-A phone or other controller runs the tournament; terminals handle the big-screen display.
-Bind the device first, then assign the terminal to the tournament it should show.
-
-[Open the tournament console](https://poker.nkucyd.cn/)
-[Read the full user guide](https://poker.nkucyd.cn/guide/)
-
-## All product documentation
-
-1. [Blind clock]({{ '/en/01-clock/' | relative_url }}) — countdown, pause/resume and time calibration
-2. [Tournament management]({{ '/en/02-tournament/' | relative_url }}) — templates, creation and live operations
-3. [Terminal setup]({{ '/en/03-terminal/' | relative_url }}) — TVs, projectors and terminal pairing
-4. [Club sizing]({{ '/en/04-scale/' | relative_url }}) — home games, small clubs and multi-screen venues
-5. [New user trial]({{ '/en/05-trial/' | relative_url }}) — quota, expiry and renewal
-6. [Themes and visuals]({{ '/en/06-themes/' | relative_url }}) — screen layouts and custom themes
-7. [Voice announcements]({{ '/en/07-voice/' | relative_url }}) — level reminders, voice options and mute
-8. [Chips and legend]({{ '/en/08-chips/' | relative_url }}) — chip colours, values and display rules
-9. [Multi-screen sync]({{ '/en/09-realtime/' | relative_url }}) — state updates, recovery and device coordination
-10. [Team collaboration]({{ '/en/10-permissions/' | relative_url }}) — roles and club isolation
-11. [FAQ]({{ '/en/11-faq/' | relative_url }}) — pairing, network loss, licensing and common issues
-12. [Pricing and trial]({{ '/en/pricing/' | relative_url }}) — trial quota, plans and renewal
-
-## Product updates
-
-{% assign en_posts = site.posts | where: "lang", "en" | sort: "date" | reverse %}
-{% for post in en_posts limit:3 %}
-- [{{ post.title | escape }}]({{ post.url | relative_url }}) — {{ post.date | date: "%Y-%m-%d" }}
-{% endfor %}
-
-[View all posts →]({{ '/en/blog/' | relative_url }})
+  <div style="text-align:center; margin-top: 24px;">
+    <a class="button button-secondary" href="{{ '/en/blog/' | relative_url }}">View all posts →</a>
+  </div>
+</section>
 
 {% include cta.html %}

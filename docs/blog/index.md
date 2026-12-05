@@ -5,8 +5,6 @@ description: 西瓜大屏的使用指南、功能说明和产品动态。
 permalink: /blog/
 ---
 
-# 产品动态
-
 这里整理西瓜大屏的使用指南、功能说明和场景案例，帮助你在正式部署前了解产品。
 
 {% assign posts = site.posts | where_exp: "post", "post.lang != 'en'" | sort: "date" | reverse %}

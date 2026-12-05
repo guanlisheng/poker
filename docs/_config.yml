@@ -57,6 +57,14 @@ defaults:
     values:
       layout: post
 
+  # Knowledge center — educational articles
+  - scope:
+      path: "knowledge"
+      type: posts
+    values:
+      layout: knowledge
+      _status: published
+
   # 英文页面统一标记语言，供导航、hreflang 与结构化数据使用
   - scope:
       path: "en"

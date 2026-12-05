@@ -1,0 +1,71 @@
+---
+layout: default
+---
+
+{% assign lang = page.lang | default: 'zh-CN' %}
+{% assign prefix = '' %}
+{% if lang == 'en' %}
+  {% assign prefix = '/en' %}
+{% endif %}
+
+<article class="knowledge-article">
+  <header class="knowledge-header">
+    <p class="knowledge-eyebrow">{% if lang == 'en' %}Knowledge Center{% else %}知识中心{% endif %}</p>
+    <h1>{{ page.title | escape }}</h1>
+
+    <div class="knowledge-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">
+        {{ page.date | date: "%Y-%m-%d" }}
+      </time>
+
+      {% if page.tags.size > 0 %}
+        <span aria-hidden="true">·</span>
+        {% for tag in page.tags %}
+          <span class="tag">{{ tag | escape }}</span>
+        {% endfor %}
+      {% endif %}
+    </div>
+
+    {% if page.description %}
+      <p class="page-description">
+        {{ page.description | escape }}
+      </p>
+    {% endif %}
+  </header>
+
+  <div class="prose knowledge-prose">
+    {{ content }}
+  </div>
+
+  {% if page.related %}
+  <section class="knowledge-related">
+    <h2>{% if lang == 'en' %}Related Articles{% else %}相关文章{% endif %}</h2>
+    <ul class="knowledge-related-list">
+      {% for related_url in page.related %}
+        {% assign related = site.posts | where: "url", related_url | first %}
+        {% if related %}
+          {% assign match_lang = false %}
+          {% if related.lang == lang %}
+            {% assign match_lang = true %}
+          {% elsif related.lang == nil %}
+            {% assign match_lang = true %}
+          {% endif %}
+          {% if match_lang %}
+        <li>
+          <a href="{{ related.url | relative_url }}">
+            {{ related.title | escape }}
+          </a>
+        </li>
+          {% endif %}
+        {% endif %}
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  <hr>
+
+  <p>
+    <a href="{{ prefix | append: '/knowledge/' | relative_url }}">← {% if lang == 'en' %}All knowledge articles{% else %}返回知识中心{% endif %}</a>
+  </p>
+</article>

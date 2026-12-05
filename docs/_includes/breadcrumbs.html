@@ -9,7 +9,11 @@
   <a href="{{ prefix | append: '/' | relative_url }}">{% if lang == 'en' %}Home{% else %}首页{% endif %}</a>
   <span aria-hidden="true">/</span>
 
-  {% if page.url contains "/blog/" %}
+  {% if page.url contains "/knowledge/" %}
+    <a href="{{ prefix | append: '/knowledge/' | relative_url }}">{% if lang == 'en' %}Knowledge{% else %}知识中心{% endif %}</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">{{ page.title | escape }}</span>
+  {% elsif page.url contains "/blog/" %}
     <a href="{{ prefix | append: '/blog/' | relative_url }}">{% if lang == 'en' %}Blog{% else %}动态{% endif %}</a>
     {% if page.layout == "post" %}
       <span aria-hidden="true">/</span>

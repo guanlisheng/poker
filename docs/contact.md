@@ -5,8 +5,6 @@ description: 通过微信（nkucyd 或 guanlisheng）或赛事控制台获取西
 permalink: /contact/
 ---
 
-# 联系我们
-
 咨询授权、试用续期、终端配对或反馈产品问题，都可以联系下面渠道。
 
 ## 微信

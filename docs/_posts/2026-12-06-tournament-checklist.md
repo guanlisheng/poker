@@ -1,7 +1,7 @@
 ---
 layout: knowledge
 title: "锦标赛组织者速查表"
-date: 2026-12-06 10:00:00 +0800
+date: 2026-12-06 08:00:00 +0800
 permalink: /knowledge/tournament-checklist/
 description: 德州扑克锦标赛组织者的单页速查表：从赛前准备到赛后收尾的完整检查清单，适合打印后带到现场使用。
 tags:

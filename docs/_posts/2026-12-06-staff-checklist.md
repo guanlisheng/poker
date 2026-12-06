@@ -1,7 +1,7 @@
 ---
 layout: knowledge
 title: "赛事现场工作人员检查清单"
-date: 2026-12-06 14:00:00 +0800
+date: 2026-12-06 08:00:00 +0800
 permalink: /knowledge/staff-checklist/
 description: 德州扑克赛事现场工作人员的检查清单：从设备准备到收尾的完整流程，适合打印后作为现场工作手册使用。
 tags:

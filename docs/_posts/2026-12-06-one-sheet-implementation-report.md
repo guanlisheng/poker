@@ -79,6 +79,7 @@ related:              # 交叉链接
 
 中文索引页使用 **Jekyll Liquid 模板** 进行内容过滤：
 
+{% raw %}
 ```liquid
 {# 一次性获取所有 One Sheet #}
 {% assign all_sheets = site.posts | where_exp: "post", "post.type == 'one-sheet' and post.lang != 'en'" %}
@@ -100,6 +101,7 @@ related:              # 交叉链接
 
 > **设计决策说明**: 避免在 `where_exp` 中链式使用多个条件（Liquid 解析器对嵌套引号和管道符的处理存在限制），改用单次 `where_exp` + 循环内 `{% if %}` 判断的方式。
 
+{% endraw %}
 ---
 
 ## 三、内容准确性验证

@@ -1,7 +1,7 @@
 ---
 layout: knowledge
 title: "盲注结构速查表"
-date: 2026-12-06 12:00:00 +0800
+date: 2026-12-06 08:00:00 +0800
 permalink: /knowledge/blind-structure-cheat-sheet/
 description: 德州扑克盲注结构的核心概念速查表：小盲、大盲、前注的含义，以及如何阅读和理解一张盲注结构表。
 tags:

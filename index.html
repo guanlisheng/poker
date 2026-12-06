@@ -330,6 +330,19 @@
         margin-top: 22px;
         font-size: clamp(16px, 1vw, 20px);
       }
+      .disclaimer-content {
+        padding: 16px 0;
+        line-height: 1.7;
+        color: #cbd5ce;
+        font-size: 14px;
+      }
+      .disclaimer-content p {
+        margin: 12px 0;
+      }
+      .disclaimer-content p:first-child {
+        color: var(--gold);
+        font-weight: 650;
+      }
     }
   </style>
 </head>
@@ -388,6 +401,7 @@
 
     <footer class="bottom">
       <span>本地计时器 · 无需登录或联网</span>
+      <a href="#disclaimer" id="disclaimerLink" style="color: inherit; text-decoration: none; cursor: pointer;">免责声明</a>
     </footer>
   </div>
 
@@ -399,6 +413,20 @@
       </div>
       <div id="settingsRows"></div>
       <p class="modal-hint">方向键上下选择项目，左右调整数值；确认或返回可关闭。设置会立即应用于当前计时器。</p>
+    </section>
+  </div>
+
+  <div class="modal" id="disclaimerModal" hidden>
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="disclaimerTitle">
+      <div class="modal-head">
+        <h2 id="disclaimerTitle">免责声明</h2>
+        <button class="close" id="closeDisclaimer" aria-label="关闭">×</button>
+      </div>
+      <div class="disclaimer-content">
+        <p><strong>本平台仅提供正规、合法的竞技体育赛事管理与展示工具，不提供投注、赌博或资金结算服务。</strong></p>
+        <p>赛事组织者及使用者应确保活动和使用方式合法合规，并对自身行为及其后果依法承担责任；平台依法应承担的责任不因本声明而免除。</p>
+      </div>
+      <p class="modal-hint" style="margin-top: 18px;">点击任意处或关闭按钮即可退出。</p>
     </section>
   </div>
 
@@ -559,6 +587,18 @@
       el("closeSettings").addEventListener("click", function () { setMenu(false); });
       el("settingsModal").addEventListener("click", function (event) {
         if (event.target === el("settingsModal")) setMenu(false);
+      });
+
+      // Disclaimer modal
+      var disclaimerModal = el("disclaimerModal");
+      el("disclaimerLink").addEventListener("click", function () {
+        disclaimerModal.hidden = false;
+      });
+      el("closeDisclaimer").addEventListener("click", function () {
+        disclaimerModal.hidden = true;
+      });
+      disclaimerModal.addEventListener("click", function (event) {
+        if (event.target === disclaimerModal) disclaimerModal.hidden = true;
       });
 
       window.TerminalRemote = {

@@ -31,7 +31,7 @@ related:
   <div class="checklist-item"><span class="check-icon">✓</span> 确认所有电视终端已配对成功，画面同步显示</div>
   <div class="checklist-item"><span class="check-icon">✓</span> 在系统中输入正确的赛事名称、日期和参赛人数</div>
   <div class="checklist-item"><span class="check-icon">✓</span> 核对盲注级别表：每级盲注金额、时长、前注设置</div>
-  <div class="checklist-item"><span class="check-icon">✓</span> 核对休息时段设置（茶歇和正餐休息的时间与时长）</div>
+  <div class="checklist-item"><span class="check-icon">✓</span> 核对休息时段设置（如赛事时长超过两小时，安排一次 10–15 分钟茶歇；较长赛事可考虑 30 分钟左右的中场休息）</div>
   <div class="checklist-item"><span class="check-icon">✓</span> 测试语音播报功能：音量适中，提示音清晰可辨</div>
   <div class="checklist-item"><span class="check-icon">✓</span> 检查大屏和终端的显示方向与位置是否适合选手观看</div>
   <div class="checklist-item"><span class="check-icon">✓</span> 准备备用电源、网线和适配器</div>
@@ -63,7 +63,7 @@ related:
   <div class="checklist-item"><span class="check-icon">✓</span> 按座位表引导选手入座，或协助随机分配座位</div>
   <div class="checklist-item"><span class="check-icon">✓</span> 确保每桌人数均衡（8–10 人/桌），多余人员加入备用桌</div>
   <div class="checklist-item"><span class="check-icon">✓</span> 向选手简要说明比赛规则、盲注结构和休息安排</div>
-  <div class="checklist-item"><span class="check-icon">✓</span> 处理迟到选手：按当前级别入场，发放对应筹码</div>
+  <div class="checklist-item"><span class="check-icon">✓</span> 处理迟到选手：按赛前公布的规则处理，起始筹码应在赛前明确定义并一致执行</div>
   <div class="checklist-item"><span class="check-icon">✓</span> 所有桌的筹码已发放完毕，检查筹码数量和颜色是否正确</div>
 </div>
 

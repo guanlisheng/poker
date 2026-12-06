@@ -231,6 +231,21 @@ p { margin: 0 0 1.2em; }
   line-height: 1.7;
 }
 
+.footer-legal-links {
+  margin-bottom: 8px;
+}
+
+.footer-legal-links a {
+  color: var(--color-muted);
+  text-decoration: none;
+  font-size: 0.82rem;
+  transition: color .15s ease;
+}
+
+.footer-legal-links a:hover {
+  color: var(--color-accent);
+}
+
 /* =========================================
    Buttons
    ========================================= */

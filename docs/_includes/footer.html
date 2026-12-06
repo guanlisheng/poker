@@ -24,6 +24,9 @@
   </div>
 
   <div class="wrapper footer-legal">
+    <div class="footer-legal-links">
+      <a href="{{ prefix | append: '/disclaimer/' | relative_url }}">{% if lang == 'en' %}Disclaimer{% else %}免责声明{% endif %}</a>
+    </div>
     {% if lang == 'en' %}
       <p>Xigua Daping is for live tournament timing, display and related management. Actual features follow the current release.</p>
       <p>© {{ "now" | date: "%Y" }} {{ site.title | escape }}. All rights reserved.</p>

@@ -1108,7 +1108,7 @@ p { margin: 0 0 1.2em; }
     width: auto;
     gap: 0;
   }
-  .nav-open .site-nav {
+  .site-nav.nav-open {
     display: flex;
   }
   .site-nav a {

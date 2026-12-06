@@ -76,5 +76,13 @@
       this.setAttribute('aria-expanded', String(!expanded));
       nav.classList.toggle('nav-open');
     });
+    // Close menu when any nav link is tapped
+    var links = nav.querySelectorAll('a[href]');
+    for (var i = 0; i < links.length; i++) {
+      links[i].addEventListener('click', function() {
+        nav.classList.remove('nav-open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    }
   });
 </script>

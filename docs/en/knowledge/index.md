@@ -39,9 +39,9 @@ permalink: /en/knowledge/
   <p style="color:var(--color-text-soft);margin-bottom:16px;font-size:0.9rem;">Single-page reference guides designed for printing. Available in Chinese.</p>
 
   <div class="knowledge-grid knowledge-onesheet-grid">
-    {% assign all_sheets = site.posts | where_exp: "post", "post.type == 'one-sheet' and post.lang != 'en'" %}
+    {% assign all_sheets = site.posts %}
     {% for post in all_sheets %}
-    {% if post.url contains "/knowledge/" %}
+    {% if post.type == 'one-sheet' and post.lang != 'en' and post.url contains "/knowledge/" %}
     <article class="knowledge-card knowledge-onesheet-card">
       <span class="knowledge-onesheet-badge">ONE SHEET</span>
       <h3>

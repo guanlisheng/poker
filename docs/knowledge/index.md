@@ -23,9 +23,9 @@ permalink: /knowledge/
 
 <div class="knowledge-grid knowledge-onesheet-grid">
 
-{% assign all_sheets = site.posts | where_exp: "post", "post.type == 'one-sheet' and post.lang != 'en'" %}
+{% assign all_sheets = site.posts %}
 {% for post in all_sheets %}
-{% if post.tags contains "基础知识" and post.url contains "/knowledge/" %}
+{% if post.lang != 'en' and post.tags contains "基础知识" and post.url contains "/knowledge/" %}
 <article class="knowledge-card knowledge-onesheet-card">
   <span class="knowledge-onesheet-badge">ONE SHEET</span>
   <h3>
@@ -53,7 +53,7 @@ permalink: /knowledge/
 {% endfor %}
 
 {% assign basics_count = 0 %}
-{% for post in all_sheets %}{% if post.tags contains "基础知识" and post.url contains "/knowledge/" %}{% assign basics_count = basics_count | plus: 1 %}{% endif %}{% endfor %}
+{% for post in all_sheets %}{% if post.lang != 'en' and post.tags contains "基础知识" and post.url contains "/knowledge/" %}{% assign basics_count = basics_count | plus: 1 %}{% endif %}{% endfor %}
 {% if basics_count == 0 %}
 <p>暂无内容。</p>
 {% endif %}
@@ -65,7 +65,7 @@ permalink: /knowledge/
 <div class="knowledge-grid knowledge-onesheet-grid">
 
 {% for post in all_sheets %}
-{% if post.tags contains "赛事运营" and post.url contains "/knowledge/" %}
+{% if post.lang != 'en' and post.tags contains "赛事运营" and post.url contains "/knowledge/" %}
 <article class="knowledge-card knowledge-onesheet-card">
   <span class="knowledge-onesheet-badge">ONE SHEET</span>
   <h3>
@@ -93,7 +93,7 @@ permalink: /knowledge/
 {% endfor %}
 
 {% assign ops_count = 0 %}
-{% for post in all_sheets %}{% if post.tags contains "赛事运营" and post.url contains "/knowledge/" %}{% assign ops_count = ops_count | plus: 1 %}{% endif %}{% endfor %}
+{% for post in all_sheets %}{% if post.lang != 'en' and post.tags contains "赛事运营" and post.url contains "/knowledge/" %}{% assign ops_count = ops_count | plus: 1 %}{% endif %}{% endfor %}
 {% if ops_count == 0 %}
 <p>暂无内容。</p>
 {% endif %}
@@ -104,11 +104,12 @@ permalink: /knowledge/
 
 ## 知识文章
 
-{% assign articles = site.posts | where_exp: "post", "post.type != 'one-sheet' and post.lang != 'en' and post.url contains '/knowledge/'" | sort: "date" | reverse %}
+{% assign articles_all = site.posts | sort: "date" | reverse %}
 
 <div class="knowledge-grid">
 
-{% for post in articles %}
+{% for post in articles_all %}
+{% if post.lang != 'en' and post.type != 'one-sheet' and post.url contains '/knowledge/' %}
 <article class="knowledge-card">
   <h3>
     <a href="{{ post.url | relative_url }}">
@@ -131,11 +132,14 @@ permalink: /knowledge/
     {% endif %}
   </div>
 </article>
+{% endif %}
 {% endfor %}
 
 </div>
 
-{% if articles.size == 0 %}
+{% assign articles_count = 0 %}
+{% for post in articles_all %}{% if post.lang != 'en' and post.type != 'one-sheet' and post.url contains '/knowledge/' %}{% assign articles_count = articles_count | plus: 1 %}{% endif %}{% endfor %}
+{% if articles_count == 0 %}
 目前还没有知识文章。请稍后再来查看。
 {% endif %}
 

@@ -59,7 +59,7 @@ related:
     <div class="stage-content">
       <h3>河牌 River（第五张公共牌）</h3>
       <p>发出最后一张公共牌。最后一次下注轮。</p>
-      <div class="card-row"><span class="card red">J♥</span><span class="card blue">8♣</span><span class="card red">5♦</span><span class="card blue">Q♠</span><span class="red">2♥</span></div>
+      <div class="card-row"><span class="card red">J♥</span><span class="card blue">8♣</span><span class="card red">5♦</span><span class="card blue">Q♠</span><span class="card red">2♥</span></div>
     </div>
   </div>
   <div class="stage-arrow">↓</div>
@@ -68,7 +68,7 @@ related:
     <div class="stage-content">
       <h3>摊牌 Showdown</h3>
       <p>剩余玩家亮出底牌，组成最佳五张牌比大小。</p>
-      <div class="card-row"><span class="card red">A♦</span><span class="card blue">K♠</span> + <span class="card red">J♥</span><span class="card blue">8♣</span><span class="card red">5♦</span><span class="card blue">Q♠</span><span class="red">2♥</span></div>
+      <div class="card-row"><span class="card red">A♦</span><span class="card blue">K♠</span> + <span class="card red">J♥</span><span class="card blue">8♣</span><span class="card red">5♦</span><span class="card blue">Q♠</span><span class="card red">2♥</span></div>
     </div>
   </div>
 </div>

@@ -58,7 +58,7 @@ related:
 </div>
 
 <div class="community-cards-diagram">
-  <div class="card-row"><span class="card red">J♥</span><span class="card blue">8♣</span><span class="card red">5♦</span><span class="card blue">Q♠</span><span class="red">2♥</span></div>
+  <div class="card-row"><span class="card red">J♥</span><span class="card blue">8♣</span><span class="card red">5♦</span><span class="card blue">Q♠</span><span class="card red">2♥</span></div>
   <span class="stage-label">河牌 River — 第五张（最后一张）单独发出</span>
 </div>
 
@@ -78,7 +78,7 @@ related:
 <small style="color:var(--color-text-soft)">两张底牌</small>
 </td>
 <td>
-<div class="card-row"><span class="card red">Q♥</span><span class="card blue">J♣</span><span class="card red">10♦</span><span class="blue">9♠</span><span class="card red">8♥</span></div>
+<div class="card-row"><span class="card red">Q♥</span><span class="card blue">J♣</span><span class="card red">10♦</span><span class="card blue">9♠</span><span class="card red">8♥</span></div>
 <small style="color:var(--color-text-soft)">五张公共牌</small>
 </div>
 </td>
@@ -94,7 +94,7 @@ related:
 <small style="color:var(--color-text-soft)">两张底牌</small>
 </td>
 <td>
-<div class="card-row"><span class="card red">K♥</span><span class="card blue">J♣</span><span class="card red">9♦</span><span class="blue">7♠</span><span class="red">3♥</span></div>
+<div class="card-row"><span class="card red">K♥</span><span class="card blue">J♣</span><span class="card red">9♦</span><span class="card blue">7♠</span><span class="card red">3♥</span></div>
 <small style="color:var(--color-text-soft)">五张公共牌</small>
 </div>
 </td>
@@ -110,7 +110,7 @@ related:
 <small style="color:var(--color-text-soft)">两张底牌</small>
 </td>
 <td>
-<div class="card-row"><span class="card red">Q♥</span><span class="card blue">J♣</span><span class="card red">10♦</span><span class="blue">8♠</span><span class="red">4♥</span></div>
+<div class="card-row"><span class="card red">Q♥</span><span class="card blue">J♣</span><span class="card red">10♦</span><span class="card blue">8♠</span><span class="card red">4♥</span></div>
 <small style="color:var(--color-text-soft)">五张公共牌</small>
 </div>
 </td>

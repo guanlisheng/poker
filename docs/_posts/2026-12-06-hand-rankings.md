@@ -42,7 +42,6 @@ related:
 <td>Straight Flush</td>
 <td>
 <div class="card-row"><span class="card blue">9♠</span><span class="card blue">8♠</span><span class="card blue">7♠</span><span class="card blue">6♠</span><span class="card blue">5♠</span></div>
-</div>
 </td>
 <td>同花顺中最大者为皇家同花顺；否则比较最大单张</td>
 </tr>
@@ -78,7 +77,7 @@ related:
 <td>顺子</td>
 <td>Straight</td>
 <td>
-<div class="card-row"><span class="card red">7♦</span><span class="card blue">6♥</span><span class="card red">5♣</span><span class="blue">4♦</span><span class="red">3♥</span></div>
+<div class="card-row"><span class="card red">7♦</span><span class="card blue">6♥</span><span class="card red">5♣</span><span class="card blue">4♦</span><span class="card red">3♥</span></div>
 </td>
 <td>五张连续点数（不分花色），A可作最高或最低；比较最大单张</td>
 </tr>
@@ -87,7 +86,7 @@ related:
 <td>三条</td>
 <td>Three of a Kind</td>
 <td>
-<div class="card-row"><span class="card red">9♦</span><span class="card red">9♥</span><span class="card red">9♣</span><span class="blue">K♠</span><span class="blue">4♥</span></div>
+<div class="card-row"><span class="card red">9♦</span><span class="card red">9♥</span><span class="card red">9♣</span><span class="card blue">K♠</span><span class="card blue">4♥</span></div>
 </td>
 <td>先比三张相同的牌，再依次比较剩余两张 Kicker</td>
 </tr>
@@ -105,7 +104,7 @@ related:
 <td>一对</td>
 <td>One Pair</td>
 <td>
-<div class="card-row"><span class="card red">8♦</span><span class="card red">8♥</span><span class="card blue">J♠</span><span class="card blue">5♣</span><span class="red">2♠</span></div>
+<div class="card-row"><span class="card red">8♦</span><span class="card red">8♥</span><span class="card blue">J♠</span><span class="card blue">5♣</span><span class="card red">2♠</span></div>
 </td>
 <td>先比对子大小，再依次比较三张 Kicker</td>
 </tr>
@@ -114,7 +113,7 @@ related:
 <td>高牌</td>
 <td>High Card</td>
 <td>
-<div class="card-row"><span class="card red">A♦</span><span class="card blue">9♠</span><span class="card red">7♣</span><span class="blue">5♦</span><span class="red">3♥</span></div>
+<div class="card-row"><span class="card red">A♦</span><span class="card blue">9♠</span><span class="card red">7♣</span><span class="card blue">5♦</span><span class="card red">3♥</span></div>
 </td>
 <td>无以上任何组合时，从最大单张逐张比较</td>
 </tr>
@@ -146,7 +145,7 @@ related:
 <td>
 <div style="margin-bottom:6px"><strong>玩家 A：</strong><span class="card red">K♦</span> <span class="card red">K♥</span></div>
 <div><strong>玩家 B：</strong><span class="card blue">K♠</span> <span class="card blue">Q♣</span></div>
-<div style="margin-top:8px;color:var(--color-text-soft);font-size:0.85rem;">公共牌：<span class="card red">K♣</span> <span class="card blue">J♠</span> <span class="card red">9♥</span> <span class="card blue">7♦</span> <span class="red">4♠</span></div>
+<div style="margin-top:8px;color:var(--color-text-soft);font-size:0.85rem;">公共牌：<span class="card red">K♣</span> <span class="card blue">J♠</span> <span class="card red">9♥</span> <span class="card blue">7♦</span> <span class="card red">4♠</span></div>
 </td>
 <td>
 <strong>玩家 A 胜。</strong><br>
@@ -160,7 +159,7 @@ related:
 <td>
 <div style="margin-bottom:6px"><strong>玩家 A：</strong><span class="card red">A♦</span> <span class="card red">10♥</span></div>
 <div><strong>玩家 B：</strong><span class="card blue">A♠</span> <span class="card blue">9♣</span></div>
-<div style="margin-top:8px;color:var(--color-text-soft);font-size:0.85rem;">公共牌：<span class="card red">A♣</span> <span class="card blue">K♠</span> <span class="card red">8♥</span> <span class="blue">5♦</span> <span class="red">3♠</span></div>
+<div style="margin-top:8px;color:var(--color-text-soft);font-size:0.85rem;">公共牌：<span class="card red">A♣</span> <span class="card blue">K♠</span> <span class="card red">8♥</span> <span class="card blue">5♦</span> <span class="card red">3♠</span></div>
 </td>
 <td>
 <strong>玩家 A 胜。</strong><br>

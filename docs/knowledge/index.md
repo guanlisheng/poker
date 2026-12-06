@@ -15,11 +15,100 @@ permalink: /knowledge/
 
 ---
 
-{% assign knowledge_posts = site.posts | where_exp: "post", "post.url contains '/knowledge/'" | where_exp: "post", "post.lang != 'en'" | sort: "date" | reverse %}
+## 速查表
+
+以下 One Sheet 是单页速查文档，适合打印后带到现场使用。
+
+### 德州扑克基础知识 · Poker Basics
+
+<div class="knowledge-grid knowledge-onesheet-grid">
+
+{% assign all_sheets = site.posts | where_exp: "post", "post.type == 'one-sheet' and post.lang != 'en'" %}
+{% for post in all_sheets %}
+{% if post.tags contains "基础知识" and post.url contains "/knowledge/" %}
+<article class="knowledge-card knowledge-onesheet-card">
+  <span class="knowledge-onesheet-badge">ONE SHEET</span>
+  <h3>
+    <a href="{{ post.url | relative_url }}">
+      {{ post.title | escape }}
+    </a>
+  </h3>
+
+  {% if post.description %}
+  <p>{{ post.description | truncatewords: 40 }}</p>
+  {% endif %}
+
+  <div class="knowledge-card-meta">
+    <time datetime="{{ post.date | date_to_xmlschema }}">
+      {{ post.date | date: "%Y-%m-%d" }}
+    </time>
+    {% if post.tags.size > 0 %}
+      {% for tag in post.tags %}
+      <span class="tag">{{ tag | escape }}</span>
+      {% endfor %}
+    {% endif %}
+  </div>
+</article>
+{% endif %}
+{% endfor %}
+
+{% assign basics_count = 0 %}
+{% for post in all_sheets %}{% if post.tags contains "基础知识" and post.url contains "/knowledge/" %}{% assign basics_count = basics_count | plus: 1 %}{% endif %}{% endfor %}
+{% if basics_count == 0 %}
+<p>暂无内容。</p>
+{% endif %}
+
+</div>
+
+### 赛事运营 · Tournament Operations
+
+<div class="knowledge-grid knowledge-onesheet-grid">
+
+{% for post in all_sheets %}
+{% if post.tags contains "赛事运营" and post.url contains "/knowledge/" %}
+<article class="knowledge-card knowledge-onesheet-card">
+  <span class="knowledge-onesheet-badge">ONE SHEET</span>
+  <h3>
+    <a href="{{ post.url | relative_url }}">
+      {{ post.title | escape }}
+    </a>
+  </h3>
+
+  {% if post.description %}
+  <p>{{ post.description | truncatewords: 40 }}</p>
+  {% endif %}
+
+  <div class="knowledge-card-meta">
+    <time datetime="{{ post.date | date_to_xmlschema }}">
+      {{ post.date | date: "%Y-%m-%d" }}
+    </time>
+    {% if post.tags.size > 0 %}
+      {% for tag in post.tags %}
+      <span class="tag">{{ tag | escape }}</span>
+      {% endfor %}
+    {% endif %}
+  </div>
+</article>
+{% endif %}
+{% endfor %}
+
+{% assign ops_count = 0 %}
+{% for post in all_sheets %}{% if post.tags contains "赛事运营" and post.url contains "/knowledge/" %}{% assign ops_count = ops_count | plus: 1 %}{% endif %}{% endfor %}
+{% if ops_count == 0 %}
+<p>暂无内容。</p>
+{% endif %}
+
+</div>
+
+---
+
+## 知识文章
+
+{% assign articles = site.posts | where_exp: "post", "post.type != 'one-sheet' and post.lang != 'en' and post.url contains '/knowledge/'" | sort: "date" | reverse %}
 
 <div class="knowledge-grid">
 
-{% for post in knowledge_posts %}
+{% for post in articles %}
 <article class="knowledge-card">
   <h3>
     <a href="{{ post.url | relative_url }}">
@@ -46,7 +135,7 @@ permalink: /knowledge/
 
 </div>
 
-{% if knowledge_posts.size == 0 %}
+{% if articles.size == 0 %}
 目前还没有知识文章。请稍后再来查看。
 {% endif %}
 

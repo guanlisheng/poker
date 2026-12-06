@@ -123,16 +123,11 @@ p { margin: 0 0 1.2em; }
 .site-brand:hover { color: var(--color-accent); opacity: .85; }
 
 .brand-mark {
-  display: grid;
-  place-items: center;
+  display: block;
   width: 36px;
   height: 36px;
-  border-radius: var(--radius-sm);
-  color: #fff;
-  background: linear-gradient(135deg, var(--color-brand), var(--color-success));
-  font-size: 0.9rem;
-  font-weight: 850;
-  box-shadow: 0 2px 8px rgba(15,43,26,.18);
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
 /* Navigation */

@@ -390,6 +390,29 @@ p { margin: 0 0 1.2em; }
   font-weight: 700;
 }
 
+/* Prose images & captions */
+.prose img {
+  max-width: 65%;
+  height: auto;
+  border-radius: var(--radius-md);
+  margin: 1.2em 0 0.4em;
+  box-shadow: 0 2px 12px rgba(0,0,0,.08);
+}
+
+@media (max-width: 640px) {
+  .prose img { max-width: 90%; }
+}
+
+.prose img + em,
+.prose img + p > em {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--color-text-soft);
+  margin-top: 0.2em;
+  margin-bottom: 1.8em;
+  font-style: normal;
+}
+
 /* =========================================
    Auto-nav (prev/next page)
    ========================================= */

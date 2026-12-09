@@ -10,7 +10,9 @@ layout: default
 
 <article class="post-article">
   <header class="post-header">
-    <p class="post-eyebrow">{% if lang == 'en' %}Product updates{% else %}产品动态{% endif %}</p>
+    {% assign is_case = false %}
+    {% for cat in page.categories %}{% if cat == '合作案例' %}{% assign is_case = true %}{% endif %}{% endfor %}
+    <p class="post-eyebrow">{% if is_case %}{% if lang == 'en' %}Customer Stories{% else %}客户案例{% endif %}{% else %}{% if lang == 'en' %}Product updates{% else %}产品动态{% endif %}{% endif %}</p>
     <h1>{{ page.title | escape }}</h1>
 
     <p class="post-meta">
@@ -40,6 +42,10 @@ layout: default
   <hr>
 
   <p>
-    <a href="{{ prefix | append: '/blog/' | relative_url }}">← {% if lang == 'en' %}All posts{% else %}返回全部动态{% endif %}</a>
+    {% if is_case %}
+      <a href="{{ prefix | append: '/clients/' | relative_url }}">← {% if lang == 'en' %}All customer stories{% else %}返回客户案例{% endif %}</a>
+    {% else %}
+      <a href="{{ prefix | append: '/blog/' | relative_url }}">← {% if lang == 'en' %}All posts{% else %}返回全部动态{% endif %}</a>
+    {% endif %}
   </p>
 </article>

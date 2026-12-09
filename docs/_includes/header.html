@@ -37,6 +37,11 @@
         {% if lang == 'en' %}Pricing{% else %}定价{% endif %}
       </a>
 
+      <a href="{{ prefix | append: '/clients/' | relative_url }}"
+         {% if page.url contains '/clients/' %}aria-current="page"{% endif %}>
+        {% if lang == 'en' %}Customer Stories{% else %}客户案例{% endif %}
+      </a>
+
       <a href="{{ prefix | append: '/blog/' | relative_url }}"
          {% if page.url contains '/blog/' %}aria-current="page"{% endif %}>
         {% if lang == 'en' %}Blog{% else %}动态{% endif %}

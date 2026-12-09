@@ -7,7 +7,8 @@ permalink: /blog/
 
 这里整理西瓜大屏的使用指南、功能说明和场景案例，帮助你在正式部署前了解产品。
 
-{% assign posts = site.posts | where_exp: "post", "post.lang != 'en' and post.layout != 'knowledge'" | sort: "date" | reverse %}
+{% assign non_case_posts = site.posts | where_exp: "post", "post.lang != 'en' and post.layout != 'knowledge'" %}
+{% assign posts = non_case_posts | where_exp: "post", "post.categories == empty or post.categories[0] != '合作案例'" | sort: "date" | reverse %}
 
 {% for post in posts %}
 <article class="blog-entry">

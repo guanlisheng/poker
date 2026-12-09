@@ -172,6 +172,9 @@ permalink: /
       <a class="home-story-link" href="{{ '/blog/fat-fish-club-xigua-daping-case-study/' | relative_url }}">
         阅读完整案例 <span aria-hidden="true">→</span>
       </a>
+      <a class="home-story-link" href="{{ '/clients/' | relative_url }}" style="margin-left: 1em; font-size: 0.9em; opacity: 0.8;">
+        查看全部客户案例 →
+      </a>
     </div>
 
     <div class="home-story-images">

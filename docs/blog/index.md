@@ -7,10 +7,12 @@ permalink: /blog/
 
 这里整理西瓜大屏的使用指南、功能说明和场景案例，帮助你在正式部署前了解产品。
 
-{% assign non_case_posts = site.posts | where_exp: "post", "post.lang != 'en' and post.layout != 'knowledge'" %}
-{% assign posts = non_case_posts | where_exp: "post", "post.categories == empty or post.categories[0] != '合作案例'" | sort: "date" | reverse %}
+{% assign cat = "合作案例" %}
+{% assign all_posts = site.posts | sort: "date" | reverse %}
 
-{% for post in posts %}
+{% for post in all_posts %}
+  {% if post.lang == 'en' or post.layout == 'knowledge' %}{% continue %}{% endif %}
+  {% if post.categories contains cat %}{% continue %}{% endif %}
 <article class="blog-entry">
   <h2>
     <a href="{{ post.url | relative_url }}">
@@ -40,6 +42,12 @@ permalink: /blog/
 </article>
 {% endfor %}
 
-{% if posts.size == 0 %}
+{% assign count = 0 %}
+{% for post in all_posts %}
+  {% if post.lang == 'en' or post.layout == 'knowledge' %}{% continue %}{% endif %}
+  {% if post.categories contains cat %}{% continue %}{% endif %}
+  {% assign count = count | plus: 1 %}
+{% endfor %}
+{% if count == 0 %}
 目前还没有文章。请稍后再来查看。
 {% endif %}

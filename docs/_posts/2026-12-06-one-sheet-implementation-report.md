@@ -1,3 +1,8 @@
+---
+layout: knowledge
+published: false
+---
+
 # 西瓜大屏 · 知识中心 One Sheet 系列 — 实施报告
 
 **日期**: 2026-12-06  

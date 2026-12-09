@@ -3,11 +3,13 @@ layout: page
 title: 客户案例
 description: "西瓜大屏在真实扑克场馆的部署案例：赛事显示、多屏同步、计时管理的实际应用。"
 permalink: /clients/
+case_category: 合作案例
 ---
 
 以下案例来自真实部署的扑克场馆，展示西瓜大屏在实际赛事环境中的使用情况。
 
-{% assign posts = site.posts | where_exp: "post", "post.lang != 'en' and post.categories contains '合作案例'" | sort: "date" | reverse %}
+{% assign zh_posts = site.posts | where_exp: "post", "post.lang != 'en' and post.layout != 'knowledge'" %}
+{% assign posts = zh_posts | where_exp: "post", "post.categories[0] == page.case_category" | sort: "date" | reverse %}
 
 {% for post in posts %}
 <article class="blog-entry">

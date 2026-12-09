@@ -4,11 +4,13 @@ title: Customer Stories
 description: "Real-world deployment cases of Xigua Daping in poker venues: tournament display, multi-screen sync, and timer management."
 permalink: /en/clients/
 lang: en
+case_category: 合作案例
 ---
 
 The following cases come from real poker venues using Xigua Daping for tournament display and management.
 
-{% assign posts = site.posts | where_exp: "post", "post.lang == 'en' and post.categories contains '合作案例'" | sort: "date" | reverse %}
+{% assign en_posts = site.posts | where: "lang", "en" %}
+{% assign posts = en_posts | where_exp: "post", "post.categories[0] == page.case_category" | sort: "date" | reverse %}
 
 {% for post in posts %}
 <article class="blog-entry">

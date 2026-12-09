@@ -1,7 +1,7 @@
 ---
 layout: default
-title: 西瓜大屏 — 线下扑克赛事计时与多屏管理系统
-description: 西瓜大屏为线下扑克赛事提供盲注计时、赛事管理、电视终端配对和多屏同步显示。从一块屏幕开始，让你的比赛更专业。
+title: 西瓜大屏 — 线下扑克赛事的计时与显示系统
+description: 西瓜大屏为线下扑克赛事提供盲注计时、赛事管理、终端配对和多屏同步。管理员在控制台管理赛事，电视终端实时显示比赛信息。
 permalink: /
 ---
 
@@ -9,12 +9,11 @@ permalink: /
   <div class="home-hero-copy">
     <span class="home-eyebrow">POKER TOURNAMENT DISPLAY SYSTEM</span>
 
-    <h1>一块屏幕，跑完整场比赛</h1>
+    <h1>西瓜大屏：线下扑克赛事的计时与显示系统</h1>
 
     <p class="home-hero-lead">
-      西瓜大屏是一款面向线下扑克赛事的盲注计时与多屏显示管理系统。
-      从创建赛事、配对电视终端到多屏同步和语音播报，
-      让盲注信息清晰可见，让赛事现场井然有序。
+      管理员在控制台创建赛事、分配终端。电视大屏实时显示当前盲注、倒计时和级别进度。
+      支持多屏同步、语音播报，从一台设备起步，按需扩展。
     </p>
 
     <div class="home-hero-actions">
@@ -24,14 +23,14 @@ permalink: /
       </a>
       <a class="button button-secondary"
          href="{{ '/pricing/' | relative_url }}">
-        了解 3 天免费试用
+        了解定价与试用
       </a>
     </div>
 
     <div class="home-hero-points">
       <span>盲注计时</span>
       <span>多屏同步</span>
-      <span>电视与浏览器终端</span>
+      <span>三种终端接入</span>
       <span>语音播报</span>
     </div>
   </div>
@@ -71,50 +70,50 @@ permalink: /
 <section class="wrapper home-features">
   <div class="home-section-heading">
     <span class="home-eyebrow">CORE FEATURES</span>
-    <h2>为现场赛事而设计</h2>
-    <p>把该显示的信息，放在该出现的地方。</p>
+    <h2>核心功能</h2>
+    <p>覆盖从开赛前配置到现场运行控制的完整流程。</p>
   </div>
 
   <div class="home-feature-grid">
     <a class="home-feature-card" href="{{ '/01-clock/' | relative_url }}">
       <span class="home-feature-number">01</span>
-      <h3>盲注计时器</h3>
-      <p>清晰展示当前级别、剩余时间、小盲大盲和下一级别信息。</p>
+      <h3>盲注计时</h3>
+      <p>服务器维护每级的目标结束时刻，所有终端据此计算剩余时间。显示当前级别、小盲/大盲和下一级预告。</p>
       <span class="home-feature-link">了解盲注计时 →</span>
     </a>
 
     <a class="home-feature-card" href="{{ '/02-tournament/' | relative_url }}">
       <span class="home-feature-number">02</span>
       <h3>赛事管理</h3>
-      <p>复用盲注模板、创建赛事，以及现场需要的各项调整操作。</p>
+      <p>复用盲注模板快速创建赛事。比赛进行中支持暂停、跳级、调整时长和人数变动。</p>
       <span class="home-feature-link">了解赛事管理 →</span>
     </a>
 
     <a class="home-feature-card" href="{{ '/03-terminal/' | relative_url }}">
       <span class="home-feature-number">03</span>
-      <h3>灵活的大屏方案</h3>
-      <p>使用安卓电视、AirPlay 投屏或浏览器终端，适配不同硬件条件。</p>
+      <h3>终端接入</h3>
+      <p>支持 Android TV 应用、AirPlay 投屏和浏览器终端三种方式。配对码绑定设备，分配给指定赛事。</p>
       <span class="home-feature-link">查看连接方式 →</span>
     </a>
 
     <a class="home-feature-card" href="{{ '/09-realtime/' | relative_url }}">
       <span class="home-feature-number">04</span>
-      <h3>多屏同步显示</h3>
-      <p>主屏和其他显示设备保持同一赛事状态，信息一致。</p>
+      <h3>多屏同步</h3>
+      <p>状态变更通过推送通知即时到达终端，周期轮询作为兜底。断网恢复后自动重新校准。</p>
       <span class="home-feature-link">了解多屏同步 →</span>
     </a>
 
     <a class="home-feature-card" href="{{ '/07-voice/' | relative_url }}">
       <span class="home-feature-number">05</span>
       <h3>语音播报</h3>
-      <p>级前提醒和级后播报，减少人工喊话的干扰。</p>
+      <p>升盲前 30 秒提醒即将进入的级别及盲注，升盲后播报当前级别。俱乐部、赛事和设备三级独立配置。</p>
       <span class="home-feature-link">了解语音功能 →</span>
     </a>
 
     <a class="home-feature-card" href="{{ '/06-themes/' | relative_url }}">
       <span class="home-feature-number">06</span>
-      <h3>自定义主题</h3>
-      <p>匹配场地风格，同时保证远距离可读性。</p>
+      <h3>主题与视觉</h3>
+      <p>内置多款主题，支持自定义 HTML 模板。核心数字保持高对比度，确保远距离可读。</p>
       <span class="home-feature-link">查看主题选项 →</span>
     </a>
   </div>
@@ -125,29 +124,29 @@ permalink: /
   <div class="wrapper">
     <div class="home-section-heading">
       <span class="home-eyebrow">SOLUTIONS BY VENUE</span>
-      <h2>根据你的场地，选择合适的方案</h2>
-      <p>无论是一场比赛还是多场并行，西瓜大屏都能适配你的实际场景。</p>
+      <h2>按场地选择方案</h2>
+      <p>从一台电视到多块屏幕并行，配置方式随场地规模调整。</p>
     </div>
 
     <div class="home-solutions-grid">
       <a class="home-solution-card" href="{{ '/04-scale/' | relative_url }}">
         <div class="home-solution-icon">🏠</div>
-        <h3>家庭局 / 小型聚会</h3>
-        <p>一台电视或投影仪，标准盲注模板，基础语音设置即可开打。</p>
+        <h3>家庭局 / 朋友聚会</h3>
+        <p>一台电视或投影，选一个标准盲注模板，打开终端即可开始。适合偶尔办赛的场景。</p>
         <span class="home-solution-link">了解家庭局方案 →</span>
       </a>
 
       <a class="home-solution-card" href="{{ '/04-scale/' | relative_url }}">
         <div class="home-solution-icon">🃏</div>
         <h3>小型俱乐部</h3>
-        <p>常用赛事模板、终端分配、筹码图例和日常运营配置。</p>
+        <p>保存常用盲注结构为模板，统一筹码图例和默认主题，为主屏和吧台屏分配终端。1–2 台设备覆盖日常运营。</p>
         <span class="home-solution-link">了解俱乐部方案 →</span>
       </a>
 
       <a class="home-solution-card" href="{{ '/04-scale/' | relative_url }}">
         <div class="home-solution-icon">🏟️</div>
         <h3>多屏赛事场地</h3>
-        <p>设备与赛事规划、角色分工、统一主题和多屏同步。</p>
+        <p>每场赛事绑定独立终端，多台电视同时显示不同比赛进度。配合角色权限区分操作和查看人员。</p>
         <span class="home-solution-link">了解多屏方案 →</span>
       </a>
     </div>
@@ -158,17 +157,17 @@ permalink: /
 <section class="wrapper home-story">
   <div class="home-section-heading">
     <span class="home-eyebrow">CUSTOMER STORY</span>
-    <h2>真实场地的真实使用</h2>
+    <h2>客户案例</h2>
   </div>
 
   <div class="home-story-card">
     <div>
       <p class="home-story-quote">
-        Fat Fish Club 自 2026 年 10 月起正式使用西瓜大屏，现场已实现
-        <span class="home-story-highlight">5 台电视同时运行 5 场赛事</span>。
+        Fat Fish Club 自 2026 年 10 月起使用西瓜大屏管理日常赛事。目前现场配置：
+        <span class="home-story-highlight">5 台电视，每台绑定一场独立赛事，同时运行</span>。
       </p>
       <p class="home-story-desc">
-        从一块赛事大屏，到五块电视并行，Fat Fish Club 用实际场景验证了西瓜大屏在多赛事、多终端环境下的能力。每场赛事独立运行，每台电视对应一场赛事，玩家抬头就能看到自己的比赛进度。
+        每场比赛拥有各自的盲注结构和计时状态。玩家在自己对应的电视前即可看到当前级别、倒计时和盲注信息，无需询问工作人员。
       </p>
       <a class="home-story-link" href="{{ '/blog/fat-fish-club-xigua-daping-case-study/' | relative_url }}">
         阅读完整案例 <span aria-hidden="true">→</span>
@@ -189,16 +188,16 @@ permalink: /
     <span class="home-stat-label">免费试用</span>
   </div>
   <div class="home-stat">
-    <span class="home-stat-number">6+</span>
-    <span class="home-stat-label">核心功能模块</span>
-  </div>
-  <div class="home-stat">
     <span class="home-stat-number">3 种</span>
     <span class="home-stat-label">终端接入方式</span>
   </div>
   <div class="home-stat">
-    <span class="home-stat-number">1 台起</span>
-    <span class="home-stat-label">灵活扩展</span>
+    <span class="home-stat-number">¥58/周</span>
+    <span class="home-stat-label">授权起步价</span>
+  </div>
+  <div class="home-stat">
+    <span class="home-stat-number">5 场</span>
+    <span class="home-stat-label">已验证并行赛事数</span>
   </div>
 </section>
 
@@ -206,33 +205,32 @@ permalink: /
 <section class="wrapper">
   <div class="home-section-heading">
     <span class="home-eyebrow">HOW IT WORKS</span>
-    <h2>四步开始你的第一场比赛</h2>
-    <p>从注册到计时，完整的配置流程。</p>
+    <h2>四步开始第一场比赛</h2>
   </div>
 
-  <div class="home-feature-grid">
+  <div class="home-steps-grid">
     <div class="home-feature-card">
       <span class="home-feature-number">1</span>
-      <h3>进入俱乐部</h3>
-      <p>登录赛事控制台，创建俱乐部或使用邀请码加入已有俱乐部。</p>
+      <h3>注册并创建俱乐部</h3>
+      <p>登录控制台，创建俱乐部或通过邀请码加入。</p>
     </div>
 
     <div class="home-feature-card">
       <span class="home-feature-number">2</span>
-      <h3>准备大屏终端</h3>
-      <p>在安卓电视或电视盒子上安装终端应用，获取配对码。</p>
+      <h3>安装终端应用</h3>
+      <p>在电视或电视盒子上打开终端页面，获取配对码。</p>
     </div>
 
     <div class="home-feature-card">
       <span class="home-feature-number">3</span>
-      <h3>绑定设备</h3>
-      <p>在管理端输入配对码完成设备绑定，将终端分配给赛事。</p>
+      <h3>配对并分配</h3>
+      <p>在管理端输入配对码完成绑定，将终端分配给赛事。</p>
     </div>
 
     <div class="home-feature-card">
       <span class="home-feature-number">4</span>
       <h3>创建赛事并开始</h3>
-      <p>选择盲注模板、主题和终端，检查大屏显示后开始计时。</p>
+      <p>选择盲注模板和主题，检查大屏显示后启动计时。</p>
     </div>
   </div>
 
@@ -251,19 +249,19 @@ permalink: /
   <div class="home-faq-list">
     <div class="home-faq-item">
       <h3>试用到期后数据会丢失吗？</h3>
-      <p>不会。试用结束后进入只读状态，已有数据保留。续期后立即恢复全部操作权限。</p>
+      <p>不会。到期后俱乐部进入只读模式：数据仍可登录查看，但不能新建或修改赛事。兑换授权码后立即恢复全部操作。</p>
     </div>
     <div class="home-faq-item">
       <h3>一台电视可以显示多场赛事吗？</h3>
-      <p>一台终端同一时间只能绑定一场赛事。如需同时展示多场比赛，需要多台终端设备。</p>
+      <p>不可以。一台终端同一时间绑定一场赛事。需要同时展示多场比赛时，使用多台终端。</p>
     </div>
     <div class="home-faq-item">
       <h3>网络断开后会怎样？</h3>
-      <p>断网期间终端保持最后显示的画面，网络恢复后自动重新连接并校准。</p>
+      <p>断网期间终端保持最后显示的画面。网络恢复后自动重连并从服务器获取最新状态、校准倒计时。</p>
     </div>
     <div class="home-faq-item">
       <h3>授权会自动扣费吗？</h3>
-      <p>不会。续期需要手动输入授权码，没有自动扣款功能。</p>
+      <p>不会。续期需要手动输入授权码，没有自动扣款机制。</p>
     </div>
   </div>
 
@@ -276,7 +274,7 @@ permalink: /
 <section class="wrapper">
   <div class="home-final-cta">
     <h2>先用一块屏幕，跑通一场比赛</h2>
-    <p>从浏览器终端开始，完成设备配对、赛事分配和倒计时测试。是否升级使用，取决于你的实际需求。</p>
+    <p>打开浏览器终端，完成配对、赛事分配和倒计时测试。3 天免费试用，无需授权码。</p>
     <a class="button button-accent" href="https://poker.nkucyd.cn/">
       进入管理端，开始试用 <span aria-hidden="true">→</span>
     </a>

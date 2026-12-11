@@ -119,35 +119,35 @@ permalink: /
   </div>
 </section>
 
-<!-- Section 3: Solutions by Venue -->
+<!-- Section 3: Solutions by Scenario -->
 <section class="home-solutions">
   <div class="wrapper">
     <div class="home-section-heading">
-      <span class="home-eyebrow">SOLUTIONS BY VENUE</span>
-      <h2>按场地选择方案</h2>
-      <p>从一台电视到多块屏幕并行，配置方式随场地规模调整。</p>
+      <span class="home-eyebrow">SOLUTIONS BY SCENARIO</span>
+      <h2>按现场选择方案</h2>
+      <p>先看同时进行的赛事数，再看显示终端数。不同的现场组合，配置方式不同。</p>
     </div>
 
     <div class="home-solutions-grid">
       <a class="home-solution-card" href="{{ '/04-scale/' | relative_url }}">
-        <div class="home-solution-icon">🏠</div>
-        <h3>家庭局 / 朋友聚会</h3>
-        <p>一台电视或投影，选一个标准盲注模板，打开终端即可开始。适合偶尔办赛的场景。</p>
-        <span class="home-solution-link">了解家庭局方案 →</span>
+        <div class="home-solution-icon">🖥️</div>
+        <h3>一场赛事，一块大屏</h3>
+        <p>创建赛事，选择盲注结构，配对一台终端，开始并控制比赛。适合家庭局、朋友局和第一次使用。</p>
+        <span class="home-solution-link">查看方案 →</span>
+      </a>
+
+      <a class="home-solution-card" href="{{ '/04-scale/' | relative_url }}">
+        <div class="home-solution-icon">📺</div>
+        <h3>一场赛事，多个位置显示</h3>
+        <p>多台终端绑定同一场赛事，读取服务器维护的同一份级别进度，各块屏幕显示相同的盲注和倒计时。</p>
+        <span class="home-solution-link">查看方案 →</span>
       </a>
 
       <a class="home-solution-card" href="{{ '/04-scale/' | relative_url }}">
         <div class="home-solution-icon">🃏</div>
-        <h3>小型俱乐部</h3>
-        <p>保存常用盲注结构为模板，统一筹码图例和默认主题，为主屏和吧台屏分配终端。1–2 台设备覆盖日常运营。</p>
-        <span class="home-solution-link">了解俱乐部方案 →</span>
-      </a>
-
-      <a class="home-solution-card" href="{{ '/04-scale/' | relative_url }}">
-        <div class="home-solution-icon">🏟️</div>
-        <h3>多屏赛事场地</h3>
-        <p>每场赛事绑定独立终端，多台电视同时显示不同比赛进度。配合角色权限区分操作和查看人员。</p>
-        <span class="home-solution-link">了解多屏方案 →</span>
+        <h3>多场赛事，分别显示</h3>
+        <p>每台终端绑定不同赛事，各场赛事维护自己的盲注结构和计时状态。Fat Fish Club 现场为 5 台电视运行 5 场赛事。</p>
+        <span class="home-solution-link">查看方案 →</span>
       </a>
     </div>
   </div>
@@ -302,7 +302,7 @@ permalink: /
       <span style="font-weight:600;">终端设置</span><span style="color:var(--color-muted); font-size:.85rem;">电视、项目投影仪和配对指南 →</span>
     </a>
     <a href="{{ '/04-scale/' | relative_url }}" style="padding:14px 18px; border:1px solid var(--color-border-light); border-radius:var(--radius-sm); display:flex; justify-content:space-between; align-items:center; color:var(--color-text); transition:background .15s ease;">
-      <span style="font-weight:600;">场地适配</span><span style="color:var(--color-muted); font-size:.85rem;">家庭局、俱乐部和多屏场地 →</span>
+      <span style="font-weight:600;">现场应用方案</span><span style="color:var(--color-muted); font-size:.85rem;">单场、多屏同步和多场并行 →</span>
     </a>
     <a href="{{ '/05-trial/' | relative_url }}" style="padding:14px 18px; border:1px solid var(--color-border-light); border-radius:var(--radius-sm); display:flex; justify-content:space-between; align-items:center; color:var(--color-text); transition:background .15s ease;">
       <span style="font-weight:600;">新用户试用</span><span style="color:var(--color-muted); font-size:.85rem;">额度、到期和续期说明 →</span>

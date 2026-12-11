@@ -1074,6 +1074,74 @@ p { margin: 0 0 1.2em; }
 }
 
 /* =========================================
+   Scenario Diagrams (solutions page)
+   Tournament-to-terminal relationships
+   ========================================= */
+.scene-diagram {
+  margin: 1.6em 0 1.8em;
+  padding: 24px 20px;
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-alt);
+  text-align: center;
+}
+
+.scene-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.scene-node {
+  display: inline-block;
+  min-width: 116px;
+  padding: 12px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: #fff;
+  color: var(--color-text);
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.scene-node span {
+  display: block;
+  margin-top: 4px;
+  color: var(--color-muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.scene-node-op {
+  border-color: rgba(46, 125, 50, .28);
+  background: var(--color-brand-light);
+  color: var(--color-brand);
+}
+
+.scene-node-op span { color: var(--color-text-soft); }
+
+.scene-node-t {
+  border-color: rgba(200, 150, 62, .38);
+  background: var(--color-accent-light);
+}
+
+.scene-arrow {
+  margin: 10px 0;
+  color: var(--color-muted);
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+@media (max-width: 640px) {
+  .scene-diagram { padding: 18px 12px; }
+  .scene-row { gap: 8px; }
+  .scene-node { min-width: 0; flex: 1 1 40%; padding: 10px 12px; font-size: 0.84rem; }
+  .scene-node span { font-size: 0.72rem; }
+}
+
+/* =========================================
    Responsive — Tablet (≤960px)
    ========================================= */
 @media (max-width: 960px) {

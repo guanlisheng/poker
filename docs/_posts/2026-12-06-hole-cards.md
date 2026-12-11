@@ -80,7 +80,6 @@ related:
 <td>
 <div class="card-row"><span class="card red">Q♥</span><span class="card blue">J♣</span><span class="card red">10♦</span><span class="card blue">9♠</span><span class="card red">8♥</span></div>
 <small style="color:var(--color-text-soft)">五张公共牌</small>
-</div>
 </td>
 <td>
 <strong>只用公共牌（0 张底牌）。</strong><br>
@@ -96,7 +95,6 @@ related:
 <td>
 <div class="card-row"><span class="card red">K♥</span><span class="card blue">J♣</span><span class="card red">9♦</span><span class="card blue">7♠</span><span class="card red">3♥</span></div>
 <small style="color:var(--color-text-soft)">五张公共牌</small>
-</div>
 </td>
 <td>
 <strong>使用两张底牌 + 三张公共牌。</strong><br>
@@ -112,7 +110,6 @@ related:
 <td>
 <div class="card-row"><span class="card red">Q♥</span><span class="card blue">J♣</span><span class="card red">10♦</span><span class="card blue">8♠</span><span class="card red">4♥</span></div>
 <small style="color:var(--color-text-soft)">五张公共牌</small>
-</div>
 </td>
 <td>
 <strong>使用一张底牌 + 四张公共牌。</strong><br>

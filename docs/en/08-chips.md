@@ -5,8 +5,6 @@ description: Chip colours, values, styles and per-tournament overrides for the b
 permalink: /en/08-chips/
 ---
 
-# Chips and legend: make values easier to recognise
-
 For a first-time player, differently coloured chips are not necessarily intuitive.
 
 A big-screen legend can show chip colours and values and cut down repeated explanations on the floor.

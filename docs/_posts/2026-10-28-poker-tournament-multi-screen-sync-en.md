@@ -13,8 +13,6 @@ tags:
 excerpt: "From TV terminal pairing to multi-screen sync, see how Xigua Daping puts tournament information in every corner of the club so blinds, countdown and event details stay visible."
 ---
 
-# How to show one poker tournament on several TVs at the same time
-
 In a Texas Hold'em club, the TV is more than decoration.
 
 Once play starts, players need the current blinds, the time remaining and the pace of the event. With one TV, everyone can usually gather around it; with several tables, several areas, or players spread across the room, one screen is not always enough.

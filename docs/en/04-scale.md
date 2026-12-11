@@ -5,8 +5,6 @@ description: Plan the right setup for your table count, display devices and need
 permalink: /en/04-scale/
 ---
 
-# From a home game to a permanent venue
-
 Do not buy hardware before deciding how it will be used. First confirm how many tournaments you need to display, who controls them and how the venue network is deployed.
 
 ## Home games

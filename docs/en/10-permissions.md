@@ -5,8 +5,6 @@ description: The boundaries between club owners, day-to-day operators and read-o
 permalink: /en/10-permissions/
 ---
 
-# Team collaboration: different people, different jobs
-
 Tournament management requires two things: accurate timing and protection against accidental changes.
 
 ```mermaid

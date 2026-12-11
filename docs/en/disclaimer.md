@@ -5,8 +5,6 @@ permalink: /en/disclaimer/
 lang: en
 ---
 
-# Disclaimer
-
 > **Important: Please read the entire disclaimer carefully before registering or using this platform.**
 
 ## 1. Platform Purpose

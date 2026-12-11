@@ -5,8 +5,6 @@ description: From blind templates to creating tournaments, running the floor and
 permalink: /en/02-tournament/
 ---
 
-# Tournament management: reuse the rules, then play
-
 A tournament can be as simple as a name and a blind template, or it can adjust level lengths, breaks, the late-registration level and the paid places.
 
 ## From blank page to kick-off

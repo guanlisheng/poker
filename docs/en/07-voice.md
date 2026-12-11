@@ -5,8 +5,6 @@ description: Pre-level reminders, post-level announcements, voice selection and 
 permalink: /en/07-voice/
 ---
 
-# Voice announcements: fewer repeated calls on the floor
-
 "Players, please note: the next level starts soon."
 
 When players cannot watch the screen constantly, spoken reminders help everyone keep up with the tournament.

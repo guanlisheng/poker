@@ -5,8 +5,6 @@ description: Create a club, bind a big-screen terminal and create your first Xig
 permalink: /en/user-guide/
 ---
 
-# Quick start
-
 From your first sign-in to a running big-screen clock, follow these steps.
 
 ```mermaid

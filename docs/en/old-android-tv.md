@@ -5,8 +5,6 @@ description: You do not always need new professional displays. Xigua Daping term
 permalink: /en/old-android-tv/
 ---
 
-# An old Android TV can still make a tournament screen
-
 If your club already owns a TV, the first question is usually:
 
 > "This TV is years old. Can it still be used?"

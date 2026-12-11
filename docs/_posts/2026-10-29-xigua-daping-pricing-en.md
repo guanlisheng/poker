@@ -14,8 +14,6 @@ tags:
 excerpt: "Xigua Daping offers a 3-day free trial plus weekly (CNY 58), monthly (CNY 198) and two-year (CNY 1,888) licences. Here is when each fits, how to buy and the common questions."
 ---
 
-# Xigua Daping pricing: 3-day free trial, weekly licence from CNY 58
-
 When you plan to use a blind clock and tournament screen in a poker club, the first question is often not about features but about money: **how much does Xigua Daping cost, and what happens when the trial ends?**
 
 Xigua Daping is built for live poker events and provides tournament management, a blind clock, TV terminal pairing, multi-screen display and voice announcements.

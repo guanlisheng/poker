@@ -5,8 +5,6 @@ description: Free trial allowance, weekly, monthly and two-year licence prices, 
 permalink: /en/pricing/
 ---
 
-# Pricing and trial
-
 Xigua Daping is built for live poker events and provides tournament management, a blind clock, TV terminal pairing, multi-screen display and voice announcements.
 
 We offer a 3-day free trial plus weekly, monthly and two-year licences. Try a real tournament on your own hardware before committing.

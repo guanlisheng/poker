@@ -5,8 +5,6 @@ description: Answers about terminal pairing, TV browsers, network recovery, tria
 permalink: /en/11-faq/
 ---
 
-# FAQ
-
 ## The TV browser cannot open the terminal page
 
 **First check the terminal address from a phone or computer.**

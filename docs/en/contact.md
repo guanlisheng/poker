@@ -5,8 +5,6 @@ description: Reach the Xigua Daping team on WeChat (nkucyd or guanlisheng) or th
 permalink: /en/contact/
 ---
 
-# Contact
-
 For licence inquiries, trial renewal, terminal pairing or product feedback, use any of the channels below.
 
 ## WeChat

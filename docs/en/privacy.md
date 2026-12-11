@@ -5,8 +5,6 @@ description: How this Xigua Daping website and related services handle data, and
 permalink: /en/privacy/
 ---
 
-# Privacy
-
 This page describes how data is handled by the Xigua Daping introduction website and related services.
 
 ## Scope

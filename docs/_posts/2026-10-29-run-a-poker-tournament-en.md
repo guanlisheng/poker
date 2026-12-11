@@ -14,8 +14,6 @@ tags:
 excerpt: "Tournament creation, blind timing, TV terminal pairing, multi-screen sync and voice announcements: how Xigua Daping runs the flow of a live Texas Hold'em event."
 ---
 
-# Running a Texas Hold'em tournament with Xigua Daping
-
 Running a Texas Hold'em tournament is not only about dealing cards and keeping score.
 
 When does it start? What level are we on? How long until the blinds go up? Is the break over? Can players in every seat see the same information?

@@ -14,8 +14,6 @@ description: "北京朝阳 MC BAR 德州酒馆于 2026 年 11 月部署西瓜大
 excerpt: "北京朝阳 MC BAR 德州酒馆于 2026 年 11 月部署西瓜大屏，结合场馆图片介绍赛事显示及使用情况。"
 ---
 
-# MC BAR 德州酒馆 × 西瓜大屏
-
 ## 场馆介绍
 
 [MC BAR 德州酒馆](https://www.dianping.com/shop/H4m9SJgvvb2jPeXw)位于北京市朝阳区垡头街道化工东里 3 号百思特大厦 3 楼，距离地铁 7 号线双合站步行约 10 分钟。

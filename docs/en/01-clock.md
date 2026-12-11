@@ -5,8 +5,6 @@ description: Server-based timing, pause and resume, manual time adjustments and 
 permalink: /en/01-clock/
 ---
 
-# Blind clock: everyone sees the same progress
-
 The biggest risk at a live event is not a countdown that is a few seconds short, but devices that disagree, leaving the host, the players and the screens out of step.
 
 ## Timing anchored to the level end time

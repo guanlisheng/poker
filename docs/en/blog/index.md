@@ -5,8 +5,6 @@ description: Guides, feature notes and product news for Xigua Daping.
 permalink: /en/blog/
 ---
 
-# Product updates
-
 Guides, feature notes and use cases that help you understand the product before a full deployment.
 
 {% assign posts = site.posts | where: "lang", "en" | sort: "date" | reverse %}

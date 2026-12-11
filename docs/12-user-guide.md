@@ -4,8 +4,6 @@ description: 从创建俱乐部、绑定大屏终端到创建赛事，完成西�
 permalink: /user-guide/
 ---
 
-# 快速入门
-
 从首次登录到大屏开始计时，按以下步骤完成配置。
 
 ```mermaid

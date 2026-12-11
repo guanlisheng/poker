@@ -5,8 +5,6 @@ description: The device and tournament quota of the 3-day trial, what happens af
 permalink: /en/05-trial/
 ---
 
-# The 3-day trial: run one real tournament first
-
 For a first attempt you do not need extra hardware, and you do not need to study every setting.
 
 ## Trial allowance

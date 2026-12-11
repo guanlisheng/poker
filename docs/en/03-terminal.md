@@ -5,8 +5,6 @@ description: Show tournament information on a big screen via a TV browser, Andro
 permalink: /en/03-terminal/
 ---
 
-# Terminal setup: turn a TV into a tournament screen
-
 The big screen displays; the console controls. You do not have to buy the same hardware for every screen.
 
 ## Browser terminal

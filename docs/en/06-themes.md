@@ -5,8 +5,6 @@ description: Theme styles for the tournament screen, custom themes and backgroun
 permalink: /en/06-themes/
 ---
 
-# Big-screen themes: readable at a distance, and on brand
-
 A tournament screen is first an information screen. The countdown, blinds and level details must be clear before any visual style makes sense.
 
 ## Full theme catalogue

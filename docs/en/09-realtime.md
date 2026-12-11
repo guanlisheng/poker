@@ -5,8 +5,6 @@ description: Tournament state updates, terminal sync, network recovery and multi
 permalink: /en/09-realtime/
 ---
 
-# Multi-screen sync: every terminal displays the latest state
-
 At a permanent venue, the main screen, the bar screen and other displays can all show the same tournament simultaneously.
 
 ## System Architecture
